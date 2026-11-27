@@ -8,7 +8,30 @@ const KEY = 'ps_save_v1';
 let S = { stars:{}, hints:3, lang:null, streak:0, best:0, lastDaily:null };
 try{ const r = localStorage.getItem(KEY); if(r) S = Object.assign(S, JSON.parse(r)); }catch(e){}
 function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
-if(!S.lang){ S.lang = ((navigator.language||'en').toLowerCase().startsWith('ar')) ? 'ar' : 'en'; }
+// ---------- languages ----------
+const LANGS = ['en','ar','fr','id','tr'];
+const LANG_NAMES = { en:'English', ar:'العربية', fr:'Français', id:'Bahasa Indonesia', tr:'Türkçe' };
+if(!S.lang || !LANGS.includes(S.lang)){
+  const nav = (navigator.language||'en').toLowerCase().slice(0,2);
+  S.lang = LANGS.includes(nav) ? nav : (nav === 'ms' ? 'id' : 'en');
+}
+// Put translations (lang-*.js) into the content arrays: [en, ar, fr, id, tr]. Missing text falls back to English.
+(function mergeTR(){
+  const TRS = window.TR || {};
+  CH.forEach(c => {
+    LANGS.forEach((lg, i) => {
+      if(i < 2) return;
+      const tr = (TRS[lg] || {})[c.id] || null;
+      c.name[i] = (tr && tr.n) || c.name[0];
+      c.story.forEach((p, k) => { p[i] = (tr && tr.s && tr.s[k]) || p[0]; });
+      c.qs.forEach((q, k) => {
+        const tq = tr && tr.q && tr.q[k];
+        q.q[i] = (tq && tq[0]) || q.q[0];
+        q.o.forEach((o, j) => { o[i] = (tq && tq[j+1]) || o[0]; });
+      });
+    });
+  });
+})();
 
 // ---------- text ----------
 const T = {
@@ -26,7 +49,7 @@ const T = {
   noAd:['No ad available now','لا يوجد إعلان الآن'], noHint:['No hints left','لا توجد تلميحات'],
   locked:['Finish the previous story first','أكمل القصة السابقة أولًا'],
   quit:['Leave this quiz?','هل تريد الخروج من الاختبار؟'], yes:['Leave','خروج'], no:['Stay','البقاء'],
-  q:['Question','السؤال'], of:['of','من'], lang:['العربية','English'],
+  q:['Question','السؤال'], of:['of','من'], lang:['Language','اللغة'],
   pbuh:[' – peace be upon him',' عليه السلام'], pbuhM:[' ﷺ',' ﷺ'],
   allDone:['You finished all the stories!','أنهيت كل القصص!'], hintsLeft:['hints','تلميحات'],
   daily:['Daily Challenge','تحدي اليوم'], dailyDone:['Done today ✓','أُنجز اليوم ✓'],
@@ -42,10 +65,43 @@ const T = {
   ramadan:['🌙 Ramadan Kareem! Daily challenge gives double hints','🌙 رمضان كريم! تحدي اليوم يعطي تلميحات مضاعفة'],
   streakLost:['Your streak restarted. Keep going!','بدأت سلسلتك من جديد. واصل!'],
 };
-const L = () => S.lang === 'ar' ? 1 : 0;
-const t = (k) => (T[k] || [k,k])[L()];
+// Extra UI languages: [fr, id, tr] appended after [en, ar].
+const T3 = {
+  title:['Quiz des histoires des prophètes','Kuis Kisah Para Nabi','Peygamber Kıssaları Bilgi Yarışması'],
+  sub:['Lis l\'histoire, puis teste-toi','Baca kisahnya, lalu uji dirimu','Kıssayı oku, sonra kendini sına'],
+  play:['Jouer','Main','Oyna'], chapters:['Histoires','Kisah','Kıssalar'],
+  next:['Suivant','Lanjut','İleri'], start:['Commencer le quiz','Mulai kuis','Teste başla'],
+  hint:['50/50','50/50','50/50'], hintAd:['+2 indices (pub)','+2 petunjuk (iklan)','+2 ipucu (reklam)'],
+  win:['Bravo !','Hebat!','Aferin!'], lose:['Réessaie','Coba lagi','Tekrar dene'],
+  loseTxt:['Tu n\'as plus de cœurs. Relis l\'histoire et réessaie.','Hatimu habis. Baca lagi kisahnya lalu coba lagi.','Kalplerin bitti. Kıssayı tekrar oku ve yeniden dene.'],
+  cont:['Continuer avec 1 cœur (pub)','Lanjut dengan 1 hati (iklan)','1 kalple devam et (reklam)'],
+  again:['Rejouer','Ulangi','Tekrar'], readAgain:['Lire l\'histoire','Baca kisah','Kıssayı oku'], nextCh:['Histoire suivante','Kisah berikutnya','Sonraki kıssa'], map:['Histoires','Kisah','Kıssalar'],
+  score:['Bonnes réponses','Jawaban benar','Doğru cevaplar'],
+  settings:['Paramètres','Pengaturan','Ayarlar'], privacy:['Options de confidentialité','Opsi privasi','Gizlilik seçenekleri'], close:['Fermer','Tutup','Kapat'],
+  noAd:['Aucune pub disponible','Iklan belum tersedia','Şu an reklam yok'], noHint:['Plus d\'indices','Petunjuk habis','İpucu kalmadı'],
+  locked:['Termine d\'abord l\'histoire précédente','Selesaikan dulu kisah sebelumnya','Önce önceki kıssayı bitir'],
+  quit:['Quitter ce quiz ?','Keluar dari kuis ini?','Testten çıkılsın mı?'], yes:['Quitter','Keluar','Çık'], no:['Rester','Tetap','Kal'],
+  q:['Question','Soal','Soru'], of:['sur','dari','/'], lang:['Langue','Bahasa','Dil'],
+  pbuh:[' (paix sur lui)',' a.s.',' (a.s.)'], pbuhM:[' ﷺ',' ﷺ',' (s.a.v.)'],
+  allDone:['Tu as terminé toutes les histoires !','Kamu telah menyelesaikan semua kisah!','Bütün kıssaları bitirdin!'], hintsLeft:['indices','petunjuk','ipucu'],
+  daily:['Défi du jour','Tantangan Harian','Günün Meydan Okuması'], dailyDone:['Fait aujourd\'hui ✓','Selesai hari ini ✓','Bugün tamamlandı ✓'],
+  dailySub:['5 questions sur toutes les histoires','5 soal dari semua kisah','Tüm kıssalardan 5 soru'],
+  dailyAgain:['Reviens demain pour un nouveau défi !','Kembali besok untuk tantangan baru!','Yeni bir meydan okuma için yarın gel!'],
+  streak:['Jours d\'affilée','Hari berturut-turut','Gün serisi'], best:['Record','Terbaik','En iyi'],
+  reward:['Récompense','Hadiah','Ödül'], hintsWord:['indices','petunjuk','ipucu'],
+  dailyLose:['Pas cette fois ! Tu peux réessayer.','Belum berhasil! Kamu bisa coba lagi.','Bu sefer olmadı! Tekrar deneyebilirsin.'],
+  home:['Accueil','Beranda','Ana sayfa'], share:['Partager','Bagikan','Paylaş'],
+  shareTxt:['J\'ai eu {s}/{n} au défi du jour des histoires des prophètes 🌙 Tu peux faire mieux ?','Aku dapat {s}/{n} di tantangan harian Kisah Para Nabi 🌙 Bisa kalahkan aku?','Peygamber Kıssaları günlük testinde {s}/{n} yaptım 🌙 Beni geçebilir misin?'],
+  shareStory:['J\'ai terminé l\'histoire de {p} avec {st}⭐ dans le quiz des histoires des prophètes 🌙','Aku menyelesaikan kisah {p} dengan {st}⭐ di Kuis Kisah Para Nabi 🌙','Peygamber Kıssaları\'nda {p} kıssasını {st}⭐ ile bitirdim 🌙'],
+  copied:['Copié ! Colle-le à tes amis','Tersalin! Tempel ke temanmu','Kopyalandı! Arkadaşlarına yapıştır'],
+  ramadan:['🌙 Ramadan Moubarak ! Le défi du jour donne deux fois plus d\'indices','🌙 Ramadan Kareem! Tantangan harian memberi petunjuk ganda','🌙 Hayırlı Ramazanlar! Günlük test iki kat ipucu verir'],
+  streakLost:['Ta série a recommencé. Continue !','Rangkaianmu dimulai lagi. Terus semangat!','Serin yeniden başladı. Devam et!'],
+};
+Object.keys(T).forEach(k => { const x = T3[k] || [T[k][0], T[k][0], T[k][0]]; T[k] = [T[k][0], T[k][1], x[0], x[1], x[2]]; });
+const L = () => Math.max(0, LANGS.indexOf(S.lang));
+const t = (k) => (T[k] || [k])[L()] || (T[k] || [k])[0];
 function applyLang(){
-  document.documentElement.lang = S.lang;
+  document.documentElement.lang = S.lang === 'id' ? 'id' : S.lang;
   document.documentElement.dir = S.lang === 'ar' ? 'rtl' : 'ltr';
   document.title = t('title');
 }
@@ -79,7 +135,7 @@ async function shareText(text){
 }
 const fill = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
 function totalStars(){ return Object.values(S.stars).reduce((a,b)=>a+b,0); }
-function chName(c){ return c.name[L()] + (c.id === 'muhammad' ? T.pbuhM[L()] : T.pbuh[L()]); }
+function chName(c){ return c.name[L()] + (c.id === 'muhammad' ? t('pbuhM') : t('pbuh')); }
 function unlocked(i){ return i === 0 || (S.stars[CH[i-1].id] || 0) >= 1; }
 function starsHTML(n){ return '★'.repeat(n) + '<i>' + '★'.repeat(3-n) + '</i>'; }
 function setColors(c){ document.documentElement.style.setProperty('--c1', c.c1); document.documentElement.style.setProperty('--c2', c.c2); }
@@ -91,7 +147,7 @@ function renderHome(){
   $('#hSub').textContent = t('sub');
   $('#hPlay').textContent = t('play');
   $('#hStars').textContent = '⭐ ' + totalStars() + ' / ' + (CH.length*3);
-  $('#hLang').textContent = t('lang');
+  $('#hLang').textContent = '🌐 ' + LANG_NAMES[S.lang];
   const done = dailyDoneToday();
   $('#hDaily').innerHTML = '📅 ' + t('daily') + (done ? ' <small>✓</small>' : '');
   $('#hDaily').classList.toggle('done', done);
@@ -101,7 +157,11 @@ function renderHome(){
   const rb = $('#hRamadan'); rb.textContent = t('ramadan'); rb.style.display = isRamadan() ? '' : 'none';
 }
 $('#hPlay').onclick = () => { renderMap(); show('map'); };
-$('#hLang').onclick = () => { S.lang = S.lang === 'ar' ? 'en' : 'ar'; save(); renderHome(); };
+function openLangs(back){
+  modal(`<h2>🌐 ${t('lang')}</h2><div class="langs">${LANGS.map(l => `<button class="btn alt sm${l === S.lang ? ' on' : ''}" data-l="${l}">${LANG_NAMES[l]}</button>`).join('')}</div>`);
+  document.querySelectorAll('.langs .btn').forEach(b => b.onclick = () => { S.lang = b.dataset.l; save(); renderHome(); closeModal(); if(back) back(); });
+}
+$('#hLang').onclick = () => openLangs();
 $('#hSet').onclick = openSettings;
 $('#hDaily').onclick = () => {
   if(dailyDoneToday()){
@@ -113,10 +173,10 @@ $('#hDaily').onclick = () => {
 
 function openSettings(){
   modal(`<h2>${t('settings')}</h2>
-    <button class="btn alt" id="mLang">${t('lang')}</button>
+    <button class="btn alt" id="mLang">🌐 ${LANG_NAMES[S.lang]}</button>
     ${Ads.privacyRequired ? `<button class="btn alt sm" id="mPriv">🔒 ${t('privacy')}</button>` : ''}
     <button class="btn" id="mClose">${t('close')}</button>`);
-  $('#mLang').onclick = () => { S.lang = S.lang === 'ar' ? 'en' : 'ar'; save(); renderHome(); closeModal(); openSettings(); };
+  $('#mLang').onclick = () => openLangs(openSettings);
   const p = $('#mPriv'); if(p) p.onclick = () => Ads.showPrivacyOptions();
   $('#mClose').onclick = closeModal;
 }
