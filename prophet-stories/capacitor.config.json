@@ -1,0 +1,10 @@
+{
+  "appId": "com.devfoxmy.prophetstories",
+  "appName": "Prophet Stories Quiz",
+  "webDir": "www",
+  "backgroundColor": "#0b1e3a",
+  "android": { "backgroundColor": "#0b1e3a" },
+  "plugins": {
+    "SplashScreen": { "launchAutoHide": false, "backgroundColor": "#0b1e3a", "showSpinner": false }
+  }
+}
