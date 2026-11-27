@@ -53,11 +53,29 @@ jobs:
           cp prophet-stories/android/app/build/outputs/bundle/release/app-release.aab out/prophet-unsigned.aab
           cp prophet-stories/android/app/build/outputs/apk/debug/app-debug.apk out/prophet-debug.apk
           if [ -n "$KS_B64" ]; then
-            echo "$KS_B64" | base64 -d > ks.jks
-            cp out/prophet-unsigned.aab out/prophet-release-signed.aab
-            jarsigner -keystore ks.jks -storepass "$KS_PASS" -sigalg SHA256withRSA -digestalg SHA-256 out/prophet-release-signed.aab "$KS_ALIAS"
+            # keep only base64 characters (removes spaces, line breaks, BOM, quotes)
+            CLEAN=$(printf '%s' "$KS_B64" | tr -cd 'A-Za-z0-9+/=')
+            echo "Base64 secret: ${#KS_B64} chars received, ${#CLEAN} valid chars kept"
+            ALIAS=$(printf '%s' "$KS_ALIAS" | tr -d '\r\n' | sed -e 's/^ *//' -e 's/ *$//')
+            if [ ${#CLEAN} -lt 1000 ]; then
+              echo "::warning::PS_KEYSTORE_BASE64 is too short (${#CLEAN} chars). Paste the CONTENT of KEYSTORE_BASE64.txt, not its name."
+              echo "base64 too short" > out/SIGNING_FAILED
+            elif ! printf '%s' "$CLEAN" | base64 -d > ks.jks 2>/dev/null; then
+              echo "::warning::PS_KEYSTORE_BASE64 is not valid base64."
+              echo "invalid base64" > out/SIGNING_FAILED
+            else
+              echo "Keystore file: $(stat -c %s ks.jks) bytes"
+              keytool -list -keystore ks.jks -storepass "$KS_PASS" 2>&1 | grep -iE "entry|fingerprint|error|password" || true
+              cp out/prophet-unsigned.aab out/prophet-release-signed.aab
+              if jarsigner -keystore ks.jks -storepass "$KS_PASS" -sigalg SHA256withRSA -digestalg SHA-256 out/prophet-release-signed.aab "$ALIAS"; then
+                echo "signed" > out/SIGNED
+              else
+                echo "::warning::jarsigner failed: check PS_KEYSTORE_PASSWORD and PS_KEY_ALIAS"
+                rm -f out/prophet-release-signed.aab
+                echo "jarsigner failed (password or alias)" > out/SIGNING_FAILED
+              fi
+            fi
             rm -f ks.jks
-            echo "signed" > out/SIGNED
           else
             echo "No PS_KEYSTORE_BASE64 secret: signed bundle skipped"
           fi
