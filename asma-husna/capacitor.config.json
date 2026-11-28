@@ -1,0 +1,10 @@
+{
+  "appId": "com.devfoxmy.asmaulhusna",
+  "appName": "99 Names of Allah",
+  "webDir": "www",
+  "backgroundColor": "#06302b",
+  "android": { "backgroundColor": "#06302b" },
+  "plugins": {
+    "SplashScreen": { "launchAutoHide": false, "backgroundColor": "#06302b", "showSpinner": false }
+  }
+}

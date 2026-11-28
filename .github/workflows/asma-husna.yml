@@ -1,0 +1,91 @@
+name: Build Asma ul Husna
+on:
+  push:
+    branches: [claude/adoring-euler-m0ora4]
+    paths:
+      - 'asma-husna/**'
+      - '.github/workflows/asma-husna.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: asma-build
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      VCODE: ${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Set version (versionCode = build number)
+        working-directory: asma-husna/android/app
+        run: |
+          CODE=$VCODE
+          sed -i -E "s/versionCode [0-9]+/versionCode $CODE/" build.gradle
+          sed -i -E "s/versionName \"[^\"]+\"/versionName \"1.0.$VCODE\"/" build.gradle
+          grep -E "versionCode|versionName" build.gradle
+      - name: Install and sync
+        working-directory: asma-husna
+        run: |
+          npm ci
+          npx esbuild src/native.js --bundle --minify --format=iife --outfile=www/js/native.js
+          npx cap sync android
+      - name: Build release bundle and debug APK
+        working-directory: asma-husna/android
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon bundleRelease assembleDebug
+      - name: Sign release bundle (only if secrets exist)
+        env:
+          KS_B64: ${{ secrets.AH_KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.AH_KEYSTORE_PASSWORD }}
+          KS_ALIAS: ${{ secrets.AH_KEY_ALIAS }}
+        run: |
+          mkdir -p out
+          cp asma-husna/android/app/build/outputs/bundle/release/app-release.aab out/asma-unsigned.aab
+          cp asma-husna/android/app/build/outputs/apk/debug/app-debug.apk out/asma-debug.apk
+          if [ -n "$KS_B64" ]; then
+            # keep only base64 characters (removes spaces, line breaks, BOM, quotes)
+            CLEAN=$(printf '%s' "$KS_B64" | tr -cd 'A-Za-z0-9+/=')
+            echo "Base64 secret: ${#KS_B64} chars received, ${#CLEAN} valid chars kept"
+            ALIAS=$(printf '%s' "$KS_ALIAS" | tr -d '\r\n' | sed -e 's/^ *//' -e 's/ *$//')
+            if [ ${#CLEAN} -lt 1000 ]; then
+              echo "::warning::AH_KEYSTORE_BASE64 is too short (${#CLEAN} chars). Paste the CONTENT of KEYSTORE_BASE64.txt, not its name."
+              echo "base64 too short" > out/SIGNING_FAILED
+            elif ! printf '%s' "$CLEAN" | base64 -d > ks.jks 2>/dev/null; then
+              echo "::warning::AH_KEYSTORE_BASE64 is not valid base64."
+              echo "invalid base64" > out/SIGNING_FAILED
+            else
+              echo "Keystore file: $(stat -c %s ks.jks) bytes"
+              keytool -list -keystore ks.jks -storepass "$KS_PASS" 2>&1 | grep -iE "entry|fingerprint|error|password" || true
+              cp out/asma-unsigned.aab out/asma-release-signed.aab
+              if jarsigner -keystore ks.jks -storepass "$KS_PASS" -sigalg SHA256withRSA -digestalg SHA-256 out/asma-release-signed.aab "$ALIAS"; then
+                echo "signed" > out/SIGNED
+              else
+                echo "::warning::jarsigner failed: check AH_KEYSTORE_PASSWORD and AH_KEY_ALIAS"
+                rm -f out/asma-release-signed.aab
+                echo "jarsigner failed (password or alias)" > out/SIGNING_FAILED
+              fi
+            fi
+            rm -f ks.jks
+          else
+            echo "No AH_KEYSTORE_BASE64 secret: signed bundle skipped"
+          fi
+      - name: Publish build to "asma-builds" branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "versionCode $VCODE / versionName 1.0.$VCODE" > out/BUILD
+          cd out
+          git init -q -b asma-builds
+          git add .
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -q -m "Asma ul Husna build ${{ github.run_number }}"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" asma-builds
