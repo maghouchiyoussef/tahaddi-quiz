@@ -70,6 +70,10 @@ Open questions for the owner: voice (Ashraf or his own voice), next prophet (Nuh
 - Pixabay (owner downloads clips himself): free under the Pixabay Content License, no credit required, but write the clip URL in the episode's `sources.txt`. No Pixabay music (Content ID claims). No clips with people's faces. Search words given to him in English.
 - The Playwright pipeline stays the base (free) for text, quiz cards, sources and timers. AI clips are B-roll on top of it.
 
+## Long-video pipeline v2 (Nuh)
+- `episodes/02-nuh/`: `voice-en-ar*.txt` (voice text, under 5,000 chars per part) → ElevenLabs → `creative_transcribe_audio` on the generation node (0 credits) gives exact word timings → `audio/lines*.json` → `node render-en.js` (cards + quiz frames) → `python3 build.py` (clips + cards + audio) → `out/nuh-en.mp4`.
+- Quran text uses Amiri Quran (apt `fonts-hosny-amiri`). Each chapter must last 10 s or more for YouTube chapters.
+
 ## Files here
 - `episodes/01-yunus/`: `script-ar.txt`, `script-en.txt`, `render-ar.js`, `render-en.js` (timings inside), `thumb-ar.js`, `thumb-en.js`. Run from that folder: `node render-en.js` (or `node render-en.js 8,42` for preview stills).
 - `shorts/quiz-1/`: the first quiz Short (Yunus, Nuh, hoopoe, Yusuf, Ayyub) in Arabic and English, with thumbnail scripts.
@@ -83,5 +87,7 @@ Open questions for the owner: voice (Ashraf or his own voice), next prophet (Nuh
 | Quiz Short 1, Arabic + English, with thumbnails | done, sent |
 | Yunus long video, Arabic (Ashraf voice), 1:51 + thumbnail | done, sent, owner liked it |
 | Yunus long video, English (Ashraf voice), 1:53 + thumbnail | done, sent, waiting for his check of text/voice sync |
+| Channel name, handle @QuranTalesQuiz, logo, banner, descriptions | done |
+| Nuh long video, English + Arabic verses (Ashraf), 8:30, 16 chapters, 5-question quiz + thumbnail | done, sent; owner must listen to every verse |
 
 Titles, descriptions and chapters for both Yunus videos were given to him in chat. English title: "Prophet Yunus (Jonah) and the Huge Fish 🐋 | Quran Story + Quiz".
