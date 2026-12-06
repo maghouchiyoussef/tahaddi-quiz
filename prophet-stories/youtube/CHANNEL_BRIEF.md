@@ -67,6 +67,7 @@ Open questions for the owner: voice (Ashraf or his own voice), next prophet (Nuh
 ## Image and video tools (owner has them, Dec 2026)
 - Higgsfield (Pro plan, about 620 credits on 2026-12-06): AI images and short clips for story scenes. Only landscapes, objects, animals, sea, sky, the ark, ruins. Never prophets, companions or angels, and no human faces. Always `estimate_image_cost` / `estimate_video_cost` first and ask the owner.
 - Canva (one brand kit exists, id `kAHDxeUCiTE`): thumbnails, banners, community posts. Ask before using paid elements.
+- Pixabay (owner downloads clips himself): free under the Pixabay Content License, no credit required, but write the clip URL in the episode's `sources.txt`. No Pixabay music (Content ID claims). No clips with people's faces. Search words given to him in English.
 - The Playwright pipeline stays the base (free) for text, quiz cards, sources and timers. AI clips are B-roll on top of it.
 
 ## Files here
