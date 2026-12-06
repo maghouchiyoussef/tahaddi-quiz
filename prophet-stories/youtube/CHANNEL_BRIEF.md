@@ -64,6 +64,11 @@ Open questions for the owner: voice (Ashraf or his own voice), next prophet (Nuh
 - Short: 1080x1920, hook 2.2 s, 5 questions of 6.2 s (reveal at 3.8 s), end card 4.5 s.
 - Thumbnails: 1280x720 for long videos, 1080x1920 for Shorts.
 
+## Image and video tools (owner has them, Dec 2026)
+- Higgsfield (Pro plan, about 620 credits on 2026-12-06): AI images and short clips for story scenes. Only landscapes, objects, animals, sea, sky, the ark, ruins. Never prophets, companions or angels, and no human faces. Always `estimate_image_cost` / `estimate_video_cost` first and ask the owner.
+- Canva (one brand kit exists, id `kAHDxeUCiTE`): thumbnails, banners, community posts. Ask before using paid elements.
+- The Playwright pipeline stays the base (free) for text, quiz cards, sources and timers. AI clips are B-roll on top of it.
+
 ## Files here
 - `episodes/01-yunus/`: `script-ar.txt`, `script-en.txt`, `render-ar.js`, `render-en.js` (timings inside), `thumb-ar.js`, `thumb-en.js`. Run from that folder: `node render-en.js` (or `node render-en.js 8,42` for preview stills).
 - `shorts/quiz-1/`: the first quiz Short (Yunus, Nuh, hoopoe, Yusuf, Ayyub) in Arabic and English, with thumbnail scripts.
