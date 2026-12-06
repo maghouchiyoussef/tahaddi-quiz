@@ -19,3 +19,18 @@ Q2 Where did the ark come to rest? Mount Uhud | Mount Judi | Mount Sinai | Mount
 Q3 What did Nuh say when they boarded? "God is enough for me" | "In the name of God is its sailing and its anchoring" | "My Lord, forgive me" | "Glory be to God" -> Hud 11:41
 
 # Video clips (Pixabay, owner downloads; write each clip URL here)
+# Clips received from the owner (Canva exports + 2 downloads), 1920x1080, checked: no faces, no symbols, no text. Audio removed in the mix.
+# Owner to confirm the origin (Pixabay URL or Canva library) of each clip.
+01-storm-clouds-to-blue-sky  -> ch0 hook, ch2 (blue sky end)
+02-rainbow-waterfall         -> ch12 peace upon Nuh
+03-clouds-to-moon-night      -> ch3 night and day, ch13 Day of Judgment
+04-green-field-wheat-wind    -> ch3 forgiveness brings rain, gardens
+05-desert-dunes              -> ch5 950 years
+06-wood-planks               -> ch7 building the ark
+07-rain-forest-road          -> ch8 rain begins
+08-mountain-fog              -> ch9 son: "I will go to a mountain"
+09-waves-to-flood            -> ch8 flood, earth bursts with springs
+10-sea-to-storm-waves        -> ch9 waves like mountains, ch11 (calm sea part)
+11-stone-ruins               -> ch1 statues and idols
+12-rainbow-field             -> ch10 water goes down, Judi
+13-dark-storm-clouds         -> ch4 their answer, ch6 "I am overpowered"
