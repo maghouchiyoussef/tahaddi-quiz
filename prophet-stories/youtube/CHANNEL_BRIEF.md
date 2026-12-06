@@ -44,7 +44,9 @@ App source: this repo, folder `prophet-stories/` (content in `www/js/content1-3.
 | Verse + meaning | one short verse, its meaning, surah and number | Short |
 | Authentic hadith | one short hadith with Bukhari/Muslim number | Short |
 
-Open questions for the owner: channel name (propose original names and check they are not taken), voice (Ashraf or his own voice), next prophet (Nuh or Yusuf proposed).
+Channel name (chosen by the owner, Dec 2026): **Quran Tales & Quiz**. Web search found no channel, app or product with this exact name (closest: "Stories from the Quran", "Stories of the Qur'an" series, a quiz book). Handle to try in YouTube Studio: `@QuranTalesQuiz` (backup `@QuranTalesAndQuiz`).
+
+Open questions for the owner: voice (Ashraf or his own voice), next prophet (Nuh or Yusuf proposed).
 
 ## Voice (ElevenLabs MCP)
 - Chosen voice: "Ashraf – Calm Documentary Narrator", voice_id `t8atLZaWuCcW6gENDwwa`, model `eleven_v4`, `generations_count: 1`. Speaks Modern Standard Arabic and English.
