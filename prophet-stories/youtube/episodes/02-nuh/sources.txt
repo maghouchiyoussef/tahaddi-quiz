@@ -20,7 +20,7 @@ Q3 What did Nuh say when they boarded? "God is enough for me" | "In the name of 
 
 # Video clips (Pixabay, owner downloads; write each clip URL here)
 # Clips received from the owner (Canva exports + 2 downloads), 1920x1080, checked: no faces, no symbols, no text. Audio removed in the mix.
-# Owner to confirm the origin (Pixabay URL or Canva library) of each clip.
+# Origin: Canva content library (owner exported them from Canva), Dec 2026. Used under the Canva Content License inside our own edited video.
 01-storm-clouds-to-blue-sky  -> ch0 hook, ch2 (blue sky end)
 02-rainbow-waterfall         -> ch12 peace upon Nuh
 03-clouds-to-moon-night      -> ch3 night and day, ch13 Day of Judgment
