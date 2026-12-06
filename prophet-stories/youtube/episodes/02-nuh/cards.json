@@ -56,7 +56,7 @@
   "quiz": [
     {"e": "⏳", "q": "How long did Nuh stay among his people?", "o": ["50 years", "950 years", "100 years", "500 years"], "c": 1, "s": "Quran, Al-Ankabut 29:14"},
     {"e": "🪵", "q": "What was the ark made of?", "o": ["Stone", "Planks and nails", "Reeds", "Iron"], "c": 1, "s": "Quran, Al-Qamar 54:13"},
-    {"e": "🚢", "q": "What did Nuh say when they boarded?", "o": ["“God is enough for me”", "“In the name of God is its sailing and its anchoring”", "“Glory be to God”", "“My Lord, forgive me”"], "c": 1, "s": "Quran, Hud 11:41"},
+    {"e": "🌊", "q": "What did Nuh say when they boarded?", "o": ["“God is enough for me”", "“In the name of God is its sailing and its anchoring”", "“Glory be to God”", "“My Lord, forgive me”"], "c": 1, "s": "Quran, Hud 11:41"},
     {"e": "⛰️", "q": "Where did the ark come to rest?", "o": ["Mount Uhud", "Mount Sinai", "Mount Judi", "Mount Arafat"], "c": 2, "s": "Quran, Hud 11:44"},
     {"e": "🌧️", "q": "What did Nuh say would bring rain and wealth?", "o": ["Building statues", "Asking God for forgiveness", "Leaving the city", "Sailing the sea"], "c": 1, "s": "Quran, Nuh 71:10-12"}
   ]
