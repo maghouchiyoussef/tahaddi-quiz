@@ -1,0 +1,79 @@
+# YouTube channel brief: Islamic stories (English + Arabic)
+
+Owner: Youssef (devfoxmy), Tangier. Public contact: devfoxmy@gmail.com.
+Goal: an English YouTube channel (and the existing Arabic one) about the stories of the prophets, the Quran and the authentic Sunnah, that also sends viewers to the free app "Prophet Stories".
+
+App on Google Play: https://play.google.com/store/apps/details?id=com.devfoxmy.prophetstories
+App source: this repo, folder `prophet-stories/` (content in `www/js/content1-3.js`, format `CH.push({id, icon, name:[en,ar], story:[[en,ar]...], qs:[{q:[en,ar],o:[[en,ar]x4],c:0}]})`).
+
+## How to talk to the owner
+- Always answer in simple Moroccan Darija written in Arabic script. He writes Darija (Latin letters) or French.
+- Work step by step and stop for him to test. Give short tables, direct links and ready-to-paste text.
+- For Play Console, AdMob, YouTube Studio and GitHub web tasks, give him a ready Arabic prompt for his "Claude in Chrome" extension.
+
+## Rules (from the owner, always in force)
+1. No copied names, logos, characters, voices, music or interfaces from any existing game, channel or brand. All assets are original, and their source is written down.
+2. Before any step that costs money or credits (ElevenLabs, subscriptions, payments) or publishes anything: ask him first and give the price. Use `estimate_only` first.
+3. Real AdMob IDs are never written in chat.
+4. Never press "Send for review", "Publish", "Start rollout" or YouTube "Publish". He does it himself.
+5. No signing keys or passwords in repos.
+6. No force-push and no git history rewrites without his permission. Push to `main` only with his permission.
+7. He never clicks his own ads.
+8. No fact without a source. Every story line shows its Quran reference (surah name + number:verse). Hadith only from Sahih al-Bukhari or Sahih Muslim, with the hadith number.
+9. Darija and Arabic content must be reviewed by him. He must listen to every Quran verse or dua read by the voice before publishing.
+10. His personal email must never appear anywhere public. Use devfoxmy@gmail.com.
+
+## Religious content rules
+- Stick to the Quran and authentic hadith. No fatwas, no sectarian or fiqh disputes.
+- Never draw or show the faces of prophets or companions. Use emoji, objects, landscapes and text.
+- Use ﷺ only for Prophet Muhammad. For other prophets write "peace be upon him" / عليه السلام.
+- In English say "a huge fish" for al-hut (as the app and the first short do). Show the Arabic verse with full tashkeel and the English meaning under it.
+
+## YouTube policy points (checked Dec 2026)
+- YouTube's "inauthentic content" policy can remove channels that post mass-produced, template-based content from monetization (YPP). Vary formats, write real scripts with sources, and add the owner's own value. Sources: https://support.google.com/youtube/answer/1311392 , https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/
+- vidIQ estimates the religion niche at about 2 to 5 USD RPM for US long-form views (a model estimate). Source: https://vidiq.com/youtube-niches/bible-study/
+- Shorts links are not clickable. Use "Related video" on each Short to point to a long video whose description has the Play link.
+- Set "Video language" correctly (English or Arabic) and "Not made for kids".
+- Bigger English channels in the niche: MercifulServant, Islam Studio, Adam – Islamic Animation, Omar & Hana. Do not copy them.
+
+## Content plan (proposed, waiting for his choices)
+| Series | Content | Rhythm |
+|---|---|---|
+| Prophet stories | 25 prophets named in the Quran, one long video each (story + 3 quiz questions + app end card) | 1 long video per week |
+| Quiz Shorts | 5 questions with timer, reveal and source | 3 Shorts per week |
+| Verse + meaning | one short verse, its meaning, surah and number | Short |
+| Authentic hadith | one short hadith with Bukhari/Muslim number | Short |
+
+Open questions for the owner: channel name (propose original names and check they are not taken), voice (Ashraf or his own voice), next prophet (Nuh or Yusuf proposed).
+
+## Voice (ElevenLabs MCP)
+- Chosen voice: "Ashraf – Calm Documentary Narrator", voice_id `t8atLZaWuCcW6gENDwwa`, model `eleven_v4`, `generations_count: 1`. Speaks Modern Standard Arabic and English.
+- Older voice (Darija app audio): Jawad `PmGnwGtnBs40iau7JfoF`.
+- Cost is about 1 credit per character. Yunus Arabic (1,312 chars with tashkeel) = 723 credits. Yunus English (1,120 chars) = 1,119 credits. Always run `estimate_only` first and ask him.
+- Never repeat a generation call to retry: it charges again.
+- Audio chain (ffmpeg): `highpass=f=80,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,loudnorm=I=-15:TP=-1.0:LRA=7,volume=1.6dB,alimiter=limit=0.89:level=false` then mono 44.1 kHz wav.
+- Line start times: use the `words` timings from `creative_get_flow_run_status` when given; otherwise `ffmpeg -af silencedetect=noise=-38dB:d=0.25`, and line breaks match pauses of 0.5 s or more.
+
+## Video pipeline (all original, no stock or copyrighted media)
+- Frames: Playwright (Chromium is pre-installed) renders HTML/CSS frames; fonts IBM Plex Sans Arabic (OFL) from `prophet-stories/www/fonts/`, emoji from Noto Color Emoji, icon from the app. Colors: gold `#f6c453`, ink `#0b1e3a`.
+- Audio: `tools/mix.py cues.json voice.wav out.wav` makes an original numpy pad plus tick, ding, whoosh and win sounds, and mixes the voice at `V0`.
+- Encode: `ffmpeg -framerate 30 -i f/%05d.jpg -i mix.wav -c:v libx264 -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart out.mp4`
+- Long video: 1920x1080, story segments (emoji + text + source pill + progress bar), "Test yourself" card, 3 questions (timer 0.8–4.4 s, reveal at 4.6 s), end card with the app.
+- Short: 1080x1920, hook 2.2 s, 5 questions of 6.2 s (reveal at 3.8 s), end card 4.5 s.
+- Thumbnails: 1280x720 for long videos, 1080x1920 for Shorts.
+
+## Files here
+- `episodes/01-yunus/`: `script-ar.txt`, `script-en.txt`, `render-ar.js`, `render-en.js` (timings inside), `thumb-ar.js`, `thumb-en.js`. Run from that folder: `node render-en.js` (or `node render-en.js 8,42` for preview stills).
+- `shorts/quiz-1/`: the first quiz Short (Yunus, Nuh, hoopoe, Yusuf, Ayyub) in Arabic and English, with thumbnail scripts.
+- `tools/mix.py`: audio mixer.
+- `thumbnails/`: finished thumbnails.
+- Finished MP4 and MP3 files are not in git (too large). They were sent to the owner in chat.
+
+## Done so far
+| Item | Status |
+|---|---|
+| Quiz Short 1, Arabic + English, with thumbnails | done, sent |
+| Yunus long video, Arabic (Ashraf voice), 1:51 + thumbnail | done, sent, owner liked it |
+| Yunus long video, English (Ashraf voice), 1:53 + thumbnail | done, sent, waiting for his check of text/voice sync |
+
+Titles, descriptions and chapters for both Yunus videos were given to him in chat. English title: "Prophet Yunus (Jonah) and the Huge Fish 🐋 | Quran Story + Quiz".
