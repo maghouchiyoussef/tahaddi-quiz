@@ -1,0 +1,63 @@
+{
+  "note": "Each card shows voice lines [from..to] (indices in voice-en-ar.txt) over a background clip. Arabic lines are Quran text (gold, RTL). src is shown in a pill.",
+  "chapters": [
+    {"t": "", "cards": [
+      {"l": [0, 0], "clip": "01", "src": "Quran, Al-Ankabut 29:14"},
+      {"l": [1, 1], "clip": "01", "title": true, "src": "Sahih al-Bukhari 3340"}]},
+    {"t": "How it all began", "cards": [
+      {"l": [2, 3], "clip": "11", "src": "Sahih al-Bukhari 4920 · Quran, Nuh 71:23"},
+      {"l": [4, 5], "clip": "11", "src": "Sahih al-Bukhari 4920"}]},
+    {"t": "God sends Nuh", "cards": [
+      {"l": [6, 8], "clip": "01", "off": 26, "src": "Quran, Al-A'raf 7:59"}]},
+    {"t": "Night and day", "cards": [
+      {"l": [9, 11], "clip": "03", "src": "Quran, Nuh 71:5-7"},
+      {"l": [12, 14], "clip": "04", "src": "Quran, Nuh 71:10-12"},
+      {"l": [15, 17], "clip": "03", "off": 18, "src": "Quran, Nuh 71:15-16"}]},
+    {"t": "Their answer", "cards": [
+      {"l": [18, 20], "clip": "13", "src": "Quran, Hud 11:27"},
+      {"l": [21, 23], "clip": "13", "src": "Quran, Hud 11:29"},
+      {"l": [24, 26], "clip": "13", "src": "Quran, Al-Qamar 54:9 · Ash-Shu'ara 26:116"}]},
+    {"t": "950 years", "cards": [
+      {"l": [27, 28], "clip": "05", "src": "Quran, Al-Ankabut 29:14"},
+      {"l": [29, 31], "clip": "05", "src": "Quran, Hud 11:40 · Hud 11:36"}]},
+    {"t": "The call for help", "cards": [
+      {"l": [32, 34], "clip": "13", "off": 5, "src": "Quran, Al-Qamar 54:10"}]},
+    {"t": "Building the ark", "cards": [
+      {"l": [35, 37], "clip": "06", "src": "Quran, Hud 11:37 · Al-Qamar 54:13"},
+      {"l": [38, 39], "clip": "06", "src": "Quran, Hud 11:38"},
+      {"l": [40, 42], "clip": "06", "src": "Quran, Hud 11:38"}]},
+    {"t": "The flood", "cards": [
+      {"l": [43, 43], "clip": "07", "src": "Quran, Hud 11:40"},
+      {"l": [44, 45], "clip": "09", "src": "Quran, Al-Qamar 54:11-12"},
+      {"l": [46, 46], "clip": "09", "src": "Quran, Hud 11:40"},
+      {"l": [47, 49], "clip": "10", "off": 12, "src": "Quran, Hud 11:41"}]},
+    {"t": "The son", "cards": [
+      {"l": [50, 51], "clip": "10", "off": 18, "src": "Quran, Hud 11:42"},
+      {"l": [52, 54], "clip": "10", "off": 22, "src": "Quran, Hud 11:42"},
+      {"l": [55, 57], "clip": "08", "src": "Quran, Hud 11:43"},
+      {"l": [58, 60], "clip": "08", "src": "Quran, Hud 11:43"},
+      {"l": [61, 62], "clip": "10", "off": 20, "src": "Quran, Hud 11:43"}]},
+    {"t": "The water goes down", "cards": [
+      {"l": [63, 65], "clip": "12", "src": "Quran, Hud 11:44"}]},
+    {"t": "A father's prayer", "cards": [
+      {"l": [66, 68], "clip": "10", "off": 0, "src": "Quran, Hud 11:45"},
+      {"l": [69, 71], "clip": "10", "off": 3, "src": "Quran, Hud 11:46"},
+      {"l": [72, 72], "clip": "10", "off": 6, "src": "Quran, Hud 11:47"}]},
+    {"t": "Peace upon Nuh", "cards": [
+      {"l": [73, 75], "clip": "02", "src": "Quran, Hud 11:48"},
+      {"l": [76, 78], "clip": "02", "src": "Quran, As-Saffat 37:79"}]},
+    {"t": "Nuh on the Day of Judgment", "cards": [
+      {"l": [79, 81], "clip": "03", "off": 20, "src": "Sahih al-Bukhari 3339"}]},
+    {"t": "Lessons", "cards": [
+      {"l": [82, 85], "clip": "04", "off": 10, "lessons": true, "src": "Quran, Nuh 71:10-12 · Hud 11:43"}]}
+  ],
+  "quiz_intro_line": 86,
+  "end_lines": [87, 88],
+  "quiz": [
+    {"e": "⏳", "q": "How long did Nuh stay among his people?", "o": ["50 years", "950 years", "100 years", "500 years"], "c": 1, "s": "Quran, Al-Ankabut 29:14"},
+    {"e": "🪵", "q": "What was the ark made of?", "o": ["Stone", "Planks and nails", "Reeds", "Iron"], "c": 1, "s": "Quran, Al-Qamar 54:13"},
+    {"e": "🚢", "q": "What did Nuh say when they boarded?", "o": ["“God is enough for me”", "“In the name of God is its sailing and its anchoring”", "“Glory be to God”", "“My Lord, forgive me”"], "c": 1, "s": "Quran, Hud 11:41"},
+    {"e": "⛰️", "q": "Where did the ark come to rest?", "o": ["Mount Uhud", "Mount Sinai", "Mount Judi", "Mount Arafat"], "c": 2, "s": "Quran, Hud 11:44"},
+    {"e": "🌧️", "q": "What did Nuh say would bring rain and wealth?", "o": ["Building statues", "Asking God for forgiveness", "Leaving the city", "Sailing the sea"], "c": 1, "s": "Quran, Nuh 71:10-12"}
+  ]
+}

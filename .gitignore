@@ -1,2 +1,6 @@
 prophet-stories/youtube/episodes/*/clips/
 prophet-stories/youtube/episodes/*/audio/
+prophet-stories/youtube/episodes/*/out/
+prophet-stories/youtube/episodes/*/cards/
+prophet-stories/youtube/episodes/*/q/
+prophet-stories/youtube/episodes/*/f/

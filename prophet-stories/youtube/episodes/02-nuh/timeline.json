@@ -1,0 +1,406 @@
+{
+ "V0": 0.8,
+ "P2": 211.29,
+ "CUT": 248.6,
+ "QI": 454.9,
+ "QS": 460.28999999999996,
+ "QE": 497.78999999999996,
+ "TAIL": 498.09,
+ "T": 509.78,
+ "cards": [
+  {
+   "i": 0,
+   "clip": "01",
+   "start": 0,
+   "end": 8.09,
+   "chapter": "",
+   "first": true
+  },
+  {
+   "i": 1,
+   "clip": "01",
+   "start": 8.09,
+   "end": 20.090000000000003,
+   "chapter": "",
+   "first": false
+  },
+  {
+   "i": 2,
+   "clip": "11",
+   "start": 20.090000000000003,
+   "end": 31.610000000000003,
+   "chapter": "How it all began",
+   "first": true
+  },
+  {
+   "i": 3,
+   "clip": "11",
+   "start": 31.610000000000003,
+   "end": 50.41,
+   "chapter": "How it all began",
+   "first": false
+  },
+  {
+   "i": 4,
+   "clip": "01",
+   "off": 26,
+   "start": 50.41,
+   "end": 71.05,
+   "chapter": "God sends Nuh",
+   "first": true
+  },
+  {
+   "i": 5,
+   "clip": "03",
+   "start": 71.05,
+   "end": 94.33,
+   "chapter": "Night and day",
+   "first": true
+  },
+  {
+   "i": 6,
+   "clip": "04",
+   "start": 94.33,
+   "end": 122.88999999999999,
+   "chapter": "Night and day",
+   "first": false
+  },
+  {
+   "i": 7,
+   "clip": "03",
+   "off": 18,
+   "start": 122.88999999999999,
+   "end": 142.97,
+   "chapter": "Night and day",
+   "first": false
+  },
+  {
+   "i": 8,
+   "clip": "13",
+   "start": 142.97,
+   "end": 158.25,
+   "chapter": "Their answer",
+   "first": true
+  },
+  {
+   "i": 9,
+   "clip": "13",
+   "start": 158.25,
+   "end": 177.87,
+   "chapter": "Their answer",
+   "first": false
+  },
+  {
+   "i": 10,
+   "clip": "13",
+   "start": 177.87,
+   "end": 189.39700000000002,
+   "chapter": "Their answer",
+   "first": false
+  },
+  {
+   "i": 11,
+   "clip": "05",
+   "start": 189.39700000000002,
+   "end": 199.33,
+   "chapter": "950 years",
+   "first": true
+  },
+  {
+   "i": 12,
+   "clip": "05",
+   "start": 199.33,
+   "end": 211.14,
+   "chapter": "950 years",
+   "first": false
+  },
+  {
+   "i": 13,
+   "clip": "13",
+   "off": 5,
+   "start": 211.14,
+   "end": 218.82,
+   "chapter": "The call for help",
+   "first": true
+  },
+  {
+   "i": 14,
+   "clip": "06",
+   "start": 218.82,
+   "end": 229.54,
+   "chapter": "Building the ark",
+   "first": true
+  },
+  {
+   "i": 15,
+   "clip": "06",
+   "start": 229.54,
+   "end": 238.26,
+   "chapter": "Building the ark",
+   "first": false
+  },
+  {
+   "i": 16,
+   "clip": "06",
+   "start": 238.26,
+   "end": 247.61999999999998,
+   "chapter": "Building the ark",
+   "first": false
+  },
+  {
+   "i": 17,
+   "clip": "07",
+   "start": 247.61999999999998,
+   "end": 251.61999999999998,
+   "chapter": "The flood",
+   "first": true
+  },
+  {
+   "i": 18,
+   "clip": "09",
+   "start": 251.61999999999998,
+   "end": 269.62,
+   "chapter": "The flood",
+   "first": false
+  },
+  {
+   "i": 19,
+   "clip": "09",
+   "start": 269.62,
+   "end": 277.46000000000004,
+   "chapter": "The flood",
+   "first": false
+  },
+  {
+   "i": 20,
+   "clip": "10",
+   "off": 12,
+   "start": 277.46000000000004,
+   "end": 292.22,
+   "chapter": "The flood",
+   "first": false
+  },
+  {
+   "i": 21,
+   "clip": "10",
+   "off": 18,
+   "start": 292.22,
+   "end": 299.22,
+   "chapter": "The son",
+   "first": true
+  },
+  {
+   "i": 22,
+   "clip": "10",
+   "off": 22,
+   "start": 299.22,
+   "end": 311.62,
+   "chapter": "The son",
+   "first": false
+  },
+  {
+   "i": 23,
+   "clip": "08",
+   "start": 311.62,
+   "end": 319.3,
+   "chapter": "The son",
+   "first": false
+  },
+  {
+   "i": 24,
+   "clip": "08",
+   "start": 319.3,
+   "end": 329.46000000000004,
+   "chapter": "The son",
+   "first": false
+  },
+  {
+   "i": 25,
+   "clip": "10",
+   "off": 20,
+   "start": 329.46000000000004,
+   "end": 337.14,
+   "chapter": "The son",
+   "first": false
+  },
+  {
+   "i": 26,
+   "clip": "12",
+   "start": 337.14,
+   "end": 358.34000000000003,
+   "chapter": "The water goes down",
+   "first": true
+  },
+  {
+   "i": 27,
+   "clip": "10",
+   "off": 0,
+   "start": 358.34000000000003,
+   "end": 369.58000000000004,
+   "chapter": "A father's prayer",
+   "first": true
+  },
+  {
+   "i": 28,
+   "clip": "10",
+   "off": 3,
+   "start": 369.58000000000004,
+   "end": 380.82000000000005,
+   "chapter": "A father's prayer",
+   "first": false
+  },
+  {
+   "i": 29,
+   "clip": "10",
+   "off": 6,
+   "start": 380.82000000000005,
+   "end": 385.14,
+   "chapter": "A father's prayer",
+   "first": false
+  },
+  {
+   "i": 30,
+   "clip": "02",
+   "start": 385.14,
+   "end": 400.9,
+   "chapter": "Peace upon Nuh",
+   "first": true
+  },
+  {
+   "i": 31,
+   "clip": "02",
+   "start": 400.9,
+   "end": 408.74,
+   "chapter": "Peace upon Nuh",
+   "first": false
+  },
+  {
+   "i": 32,
+   "clip": "03",
+   "off": 20,
+   "start": 408.74,
+   "end": 434.66,
+   "chapter": "Nuh on the Day of Judgment",
+   "first": true
+  },
+  {
+   "i": 33,
+   "clip": "04",
+   "off": 10,
+   "start": 434.66,
+   "end": 454.9,
+   "chapter": "Lessons",
+   "first": true
+  }
+ ],
+ "cues": [
+  [
+   "whoosh",
+   454.9
+  ],
+  [
+   "tick",
+   461.18999999999994
+  ],
+  [
+   "tick",
+   462.18999999999994
+  ],
+  [
+   "tick",
+   463.18999999999994
+  ],
+  [
+   "tick",
+   464.18999999999994
+  ],
+  [
+   "ding",
+   464.89
+  ],
+  [
+   "tick",
+   468.68999999999994
+  ],
+  [
+   "tick",
+   469.68999999999994
+  ],
+  [
+   "tick",
+   470.68999999999994
+  ],
+  [
+   "tick",
+   471.68999999999994
+  ],
+  [
+   "ding",
+   472.39
+  ],
+  [
+   "tick",
+   476.18999999999994
+  ],
+  [
+   "tick",
+   477.18999999999994
+  ],
+  [
+   "tick",
+   478.18999999999994
+  ],
+  [
+   "tick",
+   479.18999999999994
+  ],
+  [
+   "ding",
+   479.89
+  ],
+  [
+   "tick",
+   483.68999999999994
+  ],
+  [
+   "tick",
+   484.68999999999994
+  ],
+  [
+   "tick",
+   485.68999999999994
+  ],
+  [
+   "tick",
+   486.68999999999994
+  ],
+  [
+   "ding",
+   487.39
+  ],
+  [
+   "tick",
+   491.18999999999994
+  ],
+  [
+   "tick",
+   492.18999999999994
+  ],
+  [
+   "tick",
+   493.18999999999994
+  ],
+  [
+   "tick",
+   494.18999999999994
+  ],
+  [
+   "ding",
+   494.89
+  ],
+  [
+   "win",
+   497.78999999999996
+  ]
+ ]
+}
