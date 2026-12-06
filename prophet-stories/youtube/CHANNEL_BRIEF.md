@@ -44,7 +44,7 @@ App source: this repo, folder `prophet-stories/` (content in `www/js/content1-3.
 | Verse + meaning | one short verse, its meaning, surah and number | Short |
 | Authentic hadith | one short hadith with Bukhari/Muslim number | Short |
 
-Channel name (chosen by the owner, Dec 2026): **Quran Tales & Quiz**. Web search found no channel, app or product with this exact name (closest: "Stories from the Quran", "Stories of the Qur'an" series, a quiz book). Handle to try in YouTube Studio: `@QuranTalesQuiz` (backup `@QuranTalesAndQuiz`).
+Channel name (chosen by the owner, Dec 2026): **Quran Tales & Quiz**. Web search found no channel, app or product with this exact name (closest: "Stories from the Quran", "Stories of the Qur'an" series, a quiz book). Handle: **@QuranTalesQuiz** (accepted in YouTube Studio). Arabic name (added language): قصص القرآن واختبار. Logo, banner and descriptions: `branding/`. Basic info filled by the owner's Chrome extension; owner presses Publier himself.
 
 Open questions for the owner: voice (Ashraf or his own voice), next prophet (Nuh or Yusuf proposed).
 
