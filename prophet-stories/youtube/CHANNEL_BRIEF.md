@@ -84,10 +84,10 @@ Open questions for the owner: voice (Ashraf or his own voice), next prophet (Nuh
 ## Done so far
 | Item | Status |
 |---|---|
-| Quiz Short 1, Arabic + English, with thumbnails | done, sent |
+| Quiz Short 1, Arabic + English, with thumbnails | done; English Short PUBLISHED 2026-12-06 |
 | Yunus long video, Arabic (Ashraf voice), 1:51 + thumbnail | done, sent, owner liked it |
-| Yunus long video, English (Ashraf voice), 1:53 + thumbnail | done, sent, waiting for his check of text/voice sync |
+| Yunus long video, English (Ashraf voice), 1:53 + thumbnail | PUBLISHED 2026-12-06 |
 | Channel name, handle @QuranTalesQuiz, logo, banner, descriptions | done |
-| Nuh long video, English + Arabic verses (Ashraf), 8:30, 16 chapters, 5-question quiz + thumbnail | done, sent; owner must listen to every verse |
+| Nuh long video, English + Arabic verses (Ashraf), 8:30, 16 chapters, 5-question quiz + thumbnail | PUBLISHED by the owner 2026-12-06 |
 
 Titles, descriptions and chapters for both Yunus videos were given to him in chat. English title: "Prophet Yunus (Jonah) and the Huge Fish 🐋 | Quran Story + Quiz".
