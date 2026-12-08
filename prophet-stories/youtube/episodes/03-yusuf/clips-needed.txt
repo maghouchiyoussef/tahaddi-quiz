@@ -1,0 +1,17 @@
+# Yusuf episode: clips to download from Pexels (https://www.pexels.com/videos/). Landscape, 1080p or more, 10-30 s.
+# No people's faces, no text, no logos, no religious symbols. Name each file with its code (P01.mp4 ...).
+# Pexels license: free, no credit required. Keep each clip's Pexels URL (write it next to its code below).
+P01 stars night sky timelapse          -> hook, dream comes true, hadith
+P02 crescent moon and stars            -> the dream
+P03 desert sand dunes wind             -> the brothers' plan
+P04 old stone well                     -> the well
+P05 camels walking desert              -> caravan, brothers travel (camels far away, no close faces)
+P06 ancient columns / palace hall      -> house of the minister (empty)
+P07 dark stone room window light       -> prison
+P08 cows grazing green field           -> king's dream (fat cows)
+P09 dry wheat field                    -> king's dream (dry ears)
+P10 grain sacks / wheat grains         -> stores of the land
+P11 desert road / sand path            -> brothers come to Egypt
+P12 sunrise over hills                 -> "I am Yusuf"
+P13 white cloth blowing in the wind    -> the shirt
+# Reused from Nuh (Canva): 01 clouds to blue sky, 02 rainbow waterfall, 03 night moon, 04 green field
