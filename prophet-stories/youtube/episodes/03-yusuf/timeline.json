@@ -1,0 +1,465 @@
+{
+ "V0": 0.8,
+ "P2": 212.54,
+ "CUT": 234.3,
+ "QI": 441.59000000000003,
+ "QS": 447.24,
+ "QE": 484.74,
+ "TAIL": 485.04,
+ "T": 496.76,
+ "cards": [
+  {
+   "i": 0,
+   "clip": "P01",
+   "start": 0,
+   "end": 14.01,
+   "chapter": "",
+   "first": true
+  },
+  {
+   "i": 1,
+   "clip": "P01",
+   "start": 14.01,
+   "end": 25.37,
+   "chapter": "",
+   "first": false
+  },
+  {
+   "i": 2,
+   "clip": "P02",
+   "start": 25.37,
+   "end": 46.25,
+   "chapter": "The dream",
+   "first": true
+  },
+  {
+   "i": 3,
+   "clip": "P02",
+   "start": 46.25,
+   "end": 57.93,
+   "chapter": "The dream",
+   "first": false
+  },
+  {
+   "i": 4,
+   "clip": "P03",
+   "start": 57.93,
+   "end": 63.21,
+   "chapter": "The brothers' plan",
+   "first": true
+  },
+  {
+   "i": 5,
+   "clip": "P03",
+   "start": 63.21,
+   "end": 78.08999999999999,
+   "chapter": "The brothers' plan",
+   "first": false
+  },
+  {
+   "i": 6,
+   "clip": "P03",
+   "start": 78.08999999999999,
+   "end": 87.28999999999999,
+   "chapter": "The brothers' plan",
+   "first": false
+  },
+  {
+   "i": 7,
+   "clip": "P04",
+   "start": 87.28999999999999,
+   "end": 95.80999999999999,
+   "chapter": "The well",
+   "first": true
+  },
+  {
+   "i": 8,
+   "clip": "P04",
+   "start": 95.80999999999999,
+   "end": 107.16999999999999,
+   "chapter": "The well",
+   "first": false
+  },
+  {
+   "i": 9,
+   "clip": "P04",
+   "start": 107.16999999999999,
+   "end": 119.52999999999999,
+   "chapter": "The well",
+   "first": false
+  },
+  {
+   "i": 10,
+   "clip": "P05",
+   "start": 119.52999999999999,
+   "end": 129.49,
+   "chapter": "Sold for a few coins",
+   "first": true
+  },
+  {
+   "i": 11,
+   "clip": "P05",
+   "start": 129.49,
+   "end": 136.53,
+   "chapter": "Sold for a few coins",
+   "first": false
+  },
+  {
+   "i": 12,
+   "clip": "P06",
+   "start": 136.53,
+   "end": 146.57,
+   "chapter": "In the minister's house",
+   "first": true
+  },
+  {
+   "i": 13,
+   "clip": "P06",
+   "start": 146.57,
+   "end": 154.37,
+   "chapter": "In the minister's house",
+   "first": false
+  },
+  {
+   "i": 14,
+   "clip": "P06",
+   "start": 154.37,
+   "end": 164.89000000000001,
+   "chapter": "In the minister's house",
+   "first": false
+  },
+  {
+   "i": 15,
+   "clip": "P07",
+   "start": 164.89000000000001,
+   "end": 177.45000000000002,
+   "chapter": "Prison",
+   "first": true
+  },
+  {
+   "i": 16,
+   "clip": "P07",
+   "start": 177.45000000000002,
+   "end": 201.05,
+   "chapter": "Prison",
+   "first": false
+  },
+  {
+   "i": 17,
+   "clip": "P07",
+   "start": 201.05,
+   "end": 212.39,
+   "chapter": "Prison",
+   "first": false
+  },
+  {
+   "i": 18,
+   "clip": "P08",
+   "start": 212.39,
+   "end": 230.70999999999998,
+   "chapter": "The king's dream",
+   "first": true
+  },
+  {
+   "i": 19,
+   "clip": "P09",
+   "start": 230.70999999999998,
+   "end": 235.74999999999997,
+   "chapter": "The king's dream",
+   "first": false
+  },
+  {
+   "i": 20,
+   "clip": "P09",
+   "start": 235.74999999999997,
+   "end": 250.39,
+   "chapter": "The king's dream",
+   "first": false
+  },
+  {
+   "i": 21,
+   "clip": "01",
+   "start": 250.39,
+   "end": 256.95000000000005,
+   "chapter": "The truth comes out",
+   "first": true
+  },
+  {
+   "i": 22,
+   "clip": "01",
+   "off": 25,
+   "start": 256.95000000000005,
+   "end": 266.15000000000003,
+   "chapter": "The truth comes out",
+   "first": false
+  },
+  {
+   "i": 23,
+   "clip": "P10",
+   "start": 266.15000000000003,
+   "end": 281.31,
+   "chapter": "The stores of the land",
+   "first": true
+  },
+  {
+   "i": 24,
+   "clip": "P11",
+   "start": 281.31,
+   "end": 290.95000000000005,
+   "chapter": "The brothers come",
+   "first": true
+  },
+  {
+   "i": 25,
+   "clip": "P05",
+   "off": 6,
+   "start": 290.95000000000005,
+   "end": 298.23,
+   "chapter": "The brothers come",
+   "first": false
+  },
+  {
+   "i": 26,
+   "clip": "P11",
+   "start": 298.23,
+   "end": 303.83000000000004,
+   "chapter": "The brothers come",
+   "first": false
+  },
+  {
+   "i": 27,
+   "clip": "P11",
+   "start": 303.83000000000004,
+   "end": 308.79,
+   "chapter": "The brothers come",
+   "first": false
+  },
+  {
+   "i": 28,
+   "clip": "03",
+   "off": 18,
+   "start": 308.79,
+   "end": 318.23,
+   "chapter": "A father's grief",
+   "first": true
+  },
+  {
+   "i": 29,
+   "clip": "03",
+   "off": 22,
+   "start": 318.23,
+   "end": 325.71000000000004,
+   "chapter": "A father's grief",
+   "first": false
+  },
+  {
+   "i": 30,
+   "clip": "03",
+   "off": 26,
+   "start": 325.71000000000004,
+   "end": 332.39,
+   "chapter": "A father's grief",
+   "first": false
+  },
+  {
+   "i": 31,
+   "clip": "P12",
+   "start": 332.39,
+   "end": 342.39,
+   "chapter": "\"I am Yusuf\"",
+   "first": true
+  },
+  {
+   "i": 32,
+   "clip": "P12",
+   "start": 342.39,
+   "end": 348.31,
+   "chapter": "\"I am Yusuf\"",
+   "first": false
+  },
+  {
+   "i": 33,
+   "clip": "P12",
+   "start": 348.31,
+   "end": 357.11,
+   "chapter": "\"I am Yusuf\"",
+   "first": false
+  },
+  {
+   "i": 34,
+   "clip": "P13",
+   "start": 357.11,
+   "end": 362.59000000000003,
+   "chapter": "The shirt",
+   "first": true
+  },
+  {
+   "i": 35,
+   "clip": "P13",
+   "start": 362.59000000000003,
+   "end": 370.15,
+   "chapter": "The shirt",
+   "first": false
+  },
+  {
+   "i": 36,
+   "clip": "P13",
+   "start": 370.15,
+   "end": 375.59000000000003,
+   "chapter": "The shirt",
+   "first": false
+  },
+  {
+   "i": 37,
+   "clip": "02",
+   "start": 375.59000000000003,
+   "end": 391.19000000000005,
+   "chapter": "The dream comes true",
+   "first": true
+  },
+  {
+   "i": 38,
+   "clip": "02",
+   "start": 391.19000000000005,
+   "end": 400.31,
+   "chapter": "The dream comes true",
+   "first": false
+  },
+  {
+   "i": 39,
+   "clip": "P01",
+   "start": 400.31,
+   "end": 413.35,
+   "chapter": "The dream comes true",
+   "first": false
+  },
+  {
+   "i": 40,
+   "clip": "04",
+   "off": 10,
+   "start": 413.35,
+   "end": 433.03,
+   "chapter": "Lessons",
+   "first": true
+  },
+  {
+   "i": 41,
+   "clip": "04",
+   "off": 18,
+   "start": 433.03,
+   "end": 441.59000000000003,
+   "chapter": "Lessons",
+   "first": false
+  }
+ ],
+ "cues": [
+  [
+   "whoosh",
+   441.59000000000003
+  ],
+  [
+   "tick",
+   448.14
+  ],
+  [
+   "tick",
+   449.14
+  ],
+  [
+   "tick",
+   450.14
+  ],
+  [
+   "tick",
+   451.14
+  ],
+  [
+   "ding",
+   451.84000000000003
+  ],
+  [
+   "tick",
+   455.64
+  ],
+  [
+   "tick",
+   456.64
+  ],
+  [
+   "tick",
+   457.64
+  ],
+  [
+   "tick",
+   458.64
+  ],
+  [
+   "ding",
+   459.34000000000003
+  ],
+  [
+   "tick",
+   463.14
+  ],
+  [
+   "tick",
+   464.14
+  ],
+  [
+   "tick",
+   465.14
+  ],
+  [
+   "tick",
+   466.14
+  ],
+  [
+   "ding",
+   466.84000000000003
+  ],
+  [
+   "tick",
+   470.64
+  ],
+  [
+   "tick",
+   471.64
+  ],
+  [
+   "tick",
+   472.64
+  ],
+  [
+   "tick",
+   473.64
+  ],
+  [
+   "ding",
+   474.34000000000003
+  ],
+  [
+   "tick",
+   478.14
+  ],
+  [
+   "tick",
+   479.14
+  ],
+  [
+   "tick",
+   480.14
+  ],
+  [
+   "tick",
+   481.14
+  ],
+  [
+   "ding",
+   481.84000000000003
+  ],
+  [
+   "win",
+   484.74
+  ]
+ ]
+}
