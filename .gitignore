@@ -4,3 +4,7 @@ prophet-stories/youtube/episodes/*/out/
 prophet-stories/youtube/episodes/*/cards/
 prophet-stories/youtube/episodes/*/q/
 prophet-stories/youtube/episodes/*/f/
+prophet-stories/youtube/shorts/*/out/
+prophet-stories/youtube/shorts/*/f/
+prophet-stories/youtube/shorts/*/audio/*.wav
+prophet-stories/youtube/shorts/*/audio/*.mp3
