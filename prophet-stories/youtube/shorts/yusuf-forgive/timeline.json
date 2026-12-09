@@ -1,0 +1,39 @@
+{
+ "T": 32.33999999999999,
+ "H": 3,
+ "a0": 119.9,
+ "a1": 144.94,
+ "ES": 28.339999999999993,
+ "bg": [
+  {
+   "clip": "../../episodes/03-yusuf/clips/n/P06.mp4",
+   "off": 2,
+   "start": 0,
+   "end": 3
+  },
+  {
+   "clip": "../../episodes/03-yusuf/clips/n/P06.mp4",
+   "off": 2,
+   "start": 3,
+   "end": 12.949999999999994
+  },
+  {
+   "clip": "../../episodes/03-yusuf/clips/n/P12.mp4",
+   "off": 0,
+   "start": 12.949999999999994,
+   "end": 18.869999999999983
+  },
+  {
+   "clip": "../../episodes/03-yusuf/clips/n/P12.mp4",
+   "off": 6,
+   "start": 18.869999999999983,
+   "end": 28.339999999999993
+  },
+  {
+   "clip": "../../episodes/03-yusuf/clips/n/P12.mp4",
+   "off": 11,
+   "start": 28.339999999999993,
+   "end": 32.33999999999999
+  }
+ ]
+}

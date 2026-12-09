@@ -1,0 +1,39 @@
+{
+ "T": 31.219999999999988,
+ "H": 3,
+ "a0": 96.30000000000001,
+ "a1": 120.22,
+ "ES": 27.219999999999988,
+ "bg": [
+  {
+   "clip": "../../episodes/02-nuh/clips/n/03-clouds-to-moon-night.mp4",
+   "off": 18,
+   "start": 0,
+   "end": 3
+  },
+  {
+   "clip": "../../episodes/02-nuh/clips/n/03-clouds-to-moon-night.mp4",
+   "off": 18,
+   "start": 3,
+   "end": 12.389999999999992
+  },
+  {
+   "clip": "../../episodes/02-nuh/clips/n/03-clouds-to-moon-night.mp4",
+   "off": 22,
+   "start": 12.389999999999992,
+   "end": 19.869999999999983
+  },
+  {
+   "clip": "../../episodes/03-yusuf/clips/n/P12.mp4",
+   "off": 0,
+   "start": 19.869999999999983,
+   "end": 27.219999999999988
+  },
+  {
+   "clip": "../../episodes/03-yusuf/clips/n/P12.mp4",
+   "off": 8,
+   "start": 27.219999999999988,
+   "end": 31.219999999999988
+  }
+ ]
+}

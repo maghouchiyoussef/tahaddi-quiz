@@ -1,0 +1,8 @@
+{"out":"short-yusuf-hope-en",
+ "voice":"../../episodes/03-yusuf/audio/part2.wav","lines":"../../episodes/03-yusuf/audio/lines2.json",
+ "hook":{"emo":"💔","big":"He lost his son<br>for many years…","sub":"What did Prophet Yaqub say?"},
+ "cards":[
+  {"l":[20,22],"clip":"../../episodes/02-nuh/clips/n/03-clouds-to-moon-night.mp4","off":18,"src":"Quran, Yusuf 12:84"},
+  {"l":[23,25],"clip":"../../episodes/02-nuh/clips/n/03-clouds-to-moon-night.mp4","off":22,"src":"Quran, Yusuf 12:86"},
+  {"l":[26,28],"clip":"../../episodes/03-yusuf/clips/n/P12.mp4","off":0,"src":"Quran, Yusuf 12:87"}],
+ "end":{"emo":"🤲","big":"Never lose hope","sub":"Full story of Prophet Yusuf (8 min)<br>on our channel ▶️","clip":"../../episodes/03-yusuf/clips/n/P12.mp4","off":8}}

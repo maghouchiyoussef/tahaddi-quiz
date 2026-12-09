@@ -1,0 +1,8 @@
+{"out":"short-yusuf-forgive-en",
+ "voice":"../../episodes/03-yusuf/audio/part2.wav","lines":"../../episodes/03-yusuf/audio/lines2.json",
+ "hook":{"emo":"🕳️","big":"They threw him<br>into a well…","sub":"Years later, he met them again.<br>What did he do?"},
+ "cards":[
+  {"l":[29,31],"clip":"../../episodes/03-yusuf/clips/n/P06.mp4","off":2,"src":"Quran, Yusuf 12:89-90"},
+  {"l":[32,34],"clip":"../../episodes/03-yusuf/clips/n/P12.mp4","off":0,"src":"Quran, Yusuf 12:90"},
+  {"l":[35,37],"clip":"../../episodes/03-yusuf/clips/n/P12.mp4","off":6,"src":"Quran, Yusuf 12:92"}],
+ "end":{"emo":"🤍","big":"Forgive","sub":"Full story of Prophet Yusuf (8 min)<br>on our channel ▶️","clip":"../../episodes/03-yusuf/clips/n/P12.mp4","off":11}}
