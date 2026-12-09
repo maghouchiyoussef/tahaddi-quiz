@@ -94,3 +94,6 @@ Open questions for the owner: voice (Ashraf or his own voice), next prophet (Nuh
 | Yusuf Shorts: hope (31 s) + forgive (32 s), voice reused from the long video (0 credits, `shorts/story-short.js`); quiz 3 Yusuf (60 s, 457 credits) | done, sent |
 
 Titles, descriptions and chapters for both Yunus videos were given to him in chat. English title: "Prophet Yunus (Jonah) and the Huge Fish 🐋 | Quran Story + Quiz".
+
+## Next
+- Next long video: Prophet Musa (Moses), planned for the week of 2026-12-14 (owner's choice). Same format as Nuh/Yusuf: EN + Arabic verses, ~8:30, quiz, 2 story Shorts reusing the voice + 1 voiced quiz Short.
