@@ -1,75 +1,502 @@
 {
-  "name": "Yusuf",
-  "title_sub": "God calls it the best of stories · Story + 5 questions",
-  "split_line": 43,
-  "note": "Clips P01..P13 come from Pexels (owner downloads them, see clips-needed.txt); 01..04 are the Canva clips from the Nuh episode.",
-  "chapters": [
-    {"t": "", "cards": [
-      {"l": [0, 0], "clip": "P01", "src": "Quran, Yusuf 12:4"},
-      {"l": [1, 1], "clip": "P01", "title": true, "src": "Quran, Yusuf 12:3"}]},
-    {"t": "The dream", "cards": [
-      {"l": [2, 4], "clip": "P02", "src": "Quran, Yusuf 12:4"},
-      {"l": [5, 7], "clip": "P02", "src": "Quran, Yusuf 12:5"}]},
-    {"t": "The brothers' plan", "cards": [
-      {"l": [8, 8], "clip": "P03", "src": "Quran, Yusuf 12:8"},
-      {"l": [9, 11], "clip": "P03", "src": "Quran, Yusuf 12:9-10"},
-      {"l": [12, 14], "clip": "P03", "src": "Quran, Yusuf 12:11-13"}]},
-    {"t": "The well", "cards": [
-      {"l": [15, 15], "clip": "P04", "src": "Quran, Yusuf 12:15"},
-      {"l": [16, 18], "clip": "P04", "src": "Quran, Yusuf 12:16-18"},
-      {"l": [19, 21], "clip": "P04", "src": "Quran, Yusuf 12:18"}]},
-    {"t": "Sold for a few coins", "cards": [
-      {"l": [22, 24], "clip": "P05", "src": "Quran, Yusuf 12:19"},
-      {"l": [25, 26], "clip": "P05", "src": "Quran, Yusuf 12:20"}]},
-    {"t": "In the minister's house", "cards": [
-      {"l": [27, 30], "clip": "P06", "src": "Quran, Yusuf 12:21-22"},
-      {"l": [31, 33], "clip": "P06", "src": "Quran, Yusuf 12:23"},
-      {"l": [34, 34], "clip": "P06", "src": "Quran, Yusuf 12:25-28"}]},
-    {"t": "Prison", "cards": [
-      {"l": [35, 38], "clip": "P07", "src": "Quran, Yusuf 12:33-35"},
-      {"l": [39, 41], "clip": "P07", "src": "Quran, Yusuf 12:36-39"},
-      {"l": [42, 42], "clip": "P07", "src": "Quran, Yusuf 12:41-42"}]},
-    {"t": "The king's dream", "cards": [
-      {"l": [43, 45], "clip": "P08", "src": "Quran, Yusuf 12:43"},
-      {"l": [46, 46], "clip": "P09", "src": "Quran, Yusuf 12:44-45"},
-      {"l": [47, 47], "clip": "P09", "src": "Quran, Yusuf 12:47-49"}]},
-    {"t": "The truth comes out", "cards": [
-      {"l": [48, 48], "clip": "01", "src": "Quran, Yusuf 12:50"},
-      {"l": [49, 51], "clip": "01", "off": 25, "src": "Quran, Yusuf 12:51"}]},
-    {"t": "The stores of the land", "cards": [
-      {"l": [52, 54], "clip": "P10", "src": "Quran, Yusuf 12:54-55"}]},
-    {"t": "The brothers come", "cards": [
-      {"l": [55, 57], "clip": "P11", "src": "Quran, Yusuf 12:58"},
-      {"l": [58, 58], "clip": "P05", "off": 6, "src": "Quran, Yusuf 12:59-66"},
-      {"l": [59, 61], "clip": "P11", "src": "Quran, Yusuf 12:69"},
-      {"l": [62, 62], "clip": "P11", "src": "Quran, Yusuf 12:70-76"}]},
-    {"t": "A father's grief", "cards": [
-      {"l": [63, 65], "clip": "03", "off": 18, "src": "Quran, Yusuf 12:84"},
-      {"l": [66, 68], "clip": "03", "off": 22, "src": "Quran, Yusuf 12:86"},
-      {"l": [69, 71], "clip": "03", "off": 26, "src": "Quran, Yusuf 12:87"}]},
-    {"t": "\"I am Yusuf\"", "cards": [
-      {"l": [72, 74], "clip": "P12", "src": "Quran, Yusuf 12:89-90"},
-      {"l": [75, 77], "clip": "P12", "src": "Quran, Yusuf 12:90"},
-      {"l": [78, 80], "clip": "P12", "src": "Quran, Yusuf 12:92"}]},
-    {"t": "The shirt", "cards": [
-      {"l": [81, 81], "clip": "P13", "src": "Quran, Yusuf 12:93"},
-      {"l": [82, 84], "clip": "P13", "src": "Quran, Yusuf 12:94"},
-      {"l": [85, 87], "clip": "P13", "src": "Quran, Yusuf 12:96"}]},
-    {"t": "The dream comes true", "cards": [
-      {"l": [88, 90], "clip": "02", "src": "Quran, Yusuf 12:100"},
-      {"l": [91, 93], "clip": "02", "src": "Quran, Yusuf 12:101"},
-      {"l": [94, 94], "clip": "P01", "src": "Sahih al-Bukhari 3390"}]},
-    {"t": "Lessons", "cards": [
-      {"l": [95, 98], "clip": "04", "off": 10, "lessons": true, "src": "Quran, Yusuf 12:87 · 12:92"},
-      {"l": [99, 100], "clip": "04", "off": 18, "src": "Quran, Yusuf 12:111"}]}
-  ],
-  "quiz_intro_line": 101,
-  "end_lines": [102, 103],
-  "quiz": [
-    {"e": "⭐", "q": "How many stars did Yusuf see in his dream?", "o": ["7", "9", "11", "12"], "c": 2, "s": "Quran, Yusuf 12:4"},
-    {"e": "🐺", "q": "What did the brothers say ate Yusuf?", "o": ["A lion", "A wolf", "A snake", "A bear"], "c": 1, "s": "Quran, Yusuf 12:17"},
-    {"e": "👕", "q": "Where was Yusuf's shirt torn?", "o": ["From behind", "From the front", "The sleeve", "It was not torn"], "c": 0, "s": "Quran, Yusuf 12:28"},
-    {"e": "🐄", "q": "In the king's dream, what ate the seven fat cows?", "o": ["Lions", "Seven thin cows", "Birds", "A flood"], "c": 1, "s": "Quran, Yusuf 12:43"},
-    {"e": "👁️", "q": "What made Yaqub see again?", "o": ["Rain", "A medicine", "Yusuf's shirt", "A dream"], "c": 2, "s": "Quran, Yusuf 12:93-96"}
-  ]
+ "name": "Yusuf",
+ "title_sub": "God calls it the best of stories · Story + 5 questions",
+ "split_line": 43,
+ "note": "Clips P02-P13 from Pexels (owner downloaded, see sources.txt); PW1 = Pexels stone well inside; 01-04 = Canva clips from the Nuh episode. P01 (stars) not sent: Canva 03 night sky used instead.",
+ "chapters": [
+  {
+   "t": "",
+   "cards": [
+    {
+     "l": [
+      0,
+      0
+     ],
+     "clip": "03",
+     "src": "Quran, Yusuf 12:4",
+     "off": 20
+    },
+    {
+     "l": [
+      1,
+      1
+     ],
+     "clip": "03",
+     "title": true,
+     "src": "Quran, Yusuf 12:3",
+     "off": 24
+    }
+   ]
+  },
+  {
+   "t": "The dream",
+   "cards": [
+    {
+     "l": [
+      2,
+      4
+     ],
+     "clip": "P02",
+     "src": "Quran, Yusuf 12:4"
+    },
+    {
+     "l": [
+      5,
+      7
+     ],
+     "clip": "P02",
+     "src": "Quran, Yusuf 12:5"
+    }
+   ]
+  },
+  {
+   "t": "The brothers' plan",
+   "cards": [
+    {
+     "l": [
+      8,
+      8
+     ],
+     "clip": "P03",
+     "src": "Quran, Yusuf 12:8"
+    },
+    {
+     "l": [
+      9,
+      11
+     ],
+     "clip": "P03",
+     "src": "Quran, Yusuf 12:9-10"
+    },
+    {
+     "l": [
+      12,
+      14
+     ],
+     "clip": "P03",
+     "src": "Quran, Yusuf 12:11-13"
+    }
+   ]
+  },
+  {
+   "t": "The well",
+   "cards": [
+    {
+     "l": [
+      15,
+      15
+     ],
+     "clip": "P04",
+     "src": "Quran, Yusuf 12:15"
+    },
+    {
+     "l": [
+      16,
+      18
+     ],
+     "clip": "PW1",
+     "src": "Quran, Yusuf 12:16-18"
+    },
+    {
+     "l": [
+      19,
+      21
+     ],
+     "clip": "PW1",
+     "src": "Quran, Yusuf 12:18"
+    }
+   ]
+  },
+  {
+   "t": "Sold for a few coins",
+   "cards": [
+    {
+     "l": [
+      22,
+      24
+     ],
+     "clip": "P05",
+     "src": "Quran, Yusuf 12:19"
+    },
+    {
+     "l": [
+      25,
+      26
+     ],
+     "clip": "P05",
+     "src": "Quran, Yusuf 12:20"
+    }
+   ]
+  },
+  {
+   "t": "In the minister's house",
+   "cards": [
+    {
+     "l": [
+      27,
+      30
+     ],
+     "clip": "P6B",
+     "src": "Quran, Yusuf 12:21-22"
+    },
+    {
+     "l": [
+      31,
+      33
+     ],
+     "clip": "P06",
+     "src": "Quran, Yusuf 12:23"
+    },
+    {
+     "l": [
+      34,
+      34
+     ],
+     "clip": "P06",
+     "src": "Quran, Yusuf 12:25-28"
+    }
+   ]
+  },
+  {
+   "t": "Prison",
+   "cards": [
+    {
+     "l": [
+      35,
+      38
+     ],
+     "clip": "P07",
+     "src": "Quran, Yusuf 12:33-35"
+    },
+    {
+     "l": [
+      39,
+      41
+     ],
+     "clip": "P07",
+     "src": "Quran, Yusuf 12:36-39"
+    },
+    {
+     "l": [
+      42,
+      42
+     ],
+     "clip": "P07",
+     "src": "Quran, Yusuf 12:41-42"
+    }
+   ]
+  },
+  {
+   "t": "The king's dream",
+   "cards": [
+    {
+     "l": [
+      43,
+      45
+     ],
+     "clip": "P08",
+     "src": "Quran, Yusuf 12:43"
+    },
+    {
+     "l": [
+      46,
+      46
+     ],
+     "clip": "P9B",
+     "src": "Quran, Yusuf 12:44-45"
+    },
+    {
+     "l": [
+      47,
+      47
+     ],
+     "clip": "P09",
+     "src": "Quran, Yusuf 12:47-49"
+    }
+   ]
+  },
+  {
+   "t": "The truth comes out",
+   "cards": [
+    {
+     "l": [
+      48,
+      48
+     ],
+     "clip": "01",
+     "src": "Quran, Yusuf 12:50"
+    },
+    {
+     "l": [
+      49,
+      51
+     ],
+     "clip": "01",
+     "off": 25,
+     "src": "Quran, Yusuf 12:51"
+    }
+   ]
+  },
+  {
+   "t": "The stores of the land",
+   "cards": [
+    {
+     "l": [
+      52,
+      54
+     ],
+     "clip": "P10",
+     "src": "Quran, Yusuf 12:54-55"
+    }
+   ]
+  },
+  {
+   "t": "The brothers come",
+   "cards": [
+    {
+     "l": [
+      55,
+      57
+     ],
+     "clip": "P11",
+     "src": "Quran, Yusuf 12:58"
+    },
+    {
+     "l": [
+      58,
+      58
+     ],
+     "clip": "P5B",
+     "src": "Quran, Yusuf 12:59-66"
+    },
+    {
+     "l": [
+      59,
+      61
+     ],
+     "clip": "P11",
+     "src": "Quran, Yusuf 12:69"
+    },
+    {
+     "l": [
+      62,
+      62
+     ],
+     "clip": "P11",
+     "src": "Quran, Yusuf 12:70-76"
+    }
+   ]
+  },
+  {
+   "t": "A father's grief",
+   "cards": [
+    {
+     "l": [
+      63,
+      65
+     ],
+     "clip": "03",
+     "off": 18,
+     "src": "Quran, Yusuf 12:84"
+    },
+    {
+     "l": [
+      66,
+      68
+     ],
+     "clip": "03",
+     "off": 22,
+     "src": "Quran, Yusuf 12:86"
+    },
+    {
+     "l": [
+      69,
+      71
+     ],
+     "clip": "03",
+     "off": 26,
+     "src": "Quran, Yusuf 12:87"
+    }
+   ]
+  },
+  {
+   "t": "\"I am Yusuf\"",
+   "cards": [
+    {
+     "l": [
+      72,
+      74
+     ],
+     "clip": "P12",
+     "src": "Quran, Yusuf 12:89-90"
+    },
+    {
+     "l": [
+      75,
+      77
+     ],
+     "clip": "P12",
+     "src": "Quran, Yusuf 12:90"
+    },
+    {
+     "l": [
+      78,
+      80
+     ],
+     "clip": "P12",
+     "src": "Quran, Yusuf 12:92"
+    }
+   ]
+  },
+  {
+   "t": "The shirt",
+   "cards": [
+    {
+     "l": [
+      81,
+      81
+     ],
+     "clip": "P13",
+     "src": "Quran, Yusuf 12:93"
+    },
+    {
+     "l": [
+      82,
+      84
+     ],
+     "clip": "P13",
+     "src": "Quran, Yusuf 12:94"
+    },
+    {
+     "l": [
+      85,
+      87
+     ],
+     "clip": "P13",
+     "src": "Quran, Yusuf 12:96"
+    }
+   ]
+  },
+  {
+   "t": "The dream comes true",
+   "cards": [
+    {
+     "l": [
+      88,
+      90
+     ],
+     "clip": "02",
+     "src": "Quran, Yusuf 12:100"
+    },
+    {
+     "l": [
+      91,
+      93
+     ],
+     "clip": "02",
+     "src": "Quran, Yusuf 12:101"
+    },
+    {
+     "l": [
+      94,
+      94
+     ],
+     "clip": "03",
+     "src": "Sahih al-Bukhari 3390",
+     "off": 28
+    }
+   ]
+  },
+  {
+   "t": "Lessons",
+   "cards": [
+    {
+     "l": [
+      95,
+      98
+     ],
+     "clip": "04",
+     "off": 10,
+     "lessons": true,
+     "src": "Quran, Yusuf 12:87 · 12:92"
+    },
+    {
+     "l": [
+      99,
+      100
+     ],
+     "clip": "04",
+     "off": 18,
+     "src": "Quran, Yusuf 12:111"
+    }
+   ]
+  }
+ ],
+ "quiz_intro_line": 101,
+ "end_lines": [
+  102,
+  103
+ ],
+ "quiz": [
+  {
+   "e": "⭐",
+   "q": "How many stars did Yusuf see in his dream?",
+   "o": [
+    "7",
+    "9",
+    "11",
+    "12"
+   ],
+   "c": 2,
+   "s": "Quran, Yusuf 12:4"
+  },
+  {
+   "e": "🐺",
+   "q": "What did the brothers say ate Yusuf?",
+   "o": [
+    "A lion",
+    "A wolf",
+    "A snake",
+    "A bear"
+   ],
+   "c": 1,
+   "s": "Quran, Yusuf 12:17"
+  },
+  {
+   "e": "👕",
+   "q": "Where was Yusuf's shirt torn?",
+   "o": [
+    "From behind",
+    "From the front",
+    "The sleeve",
+    "It was not torn"
+   ],
+   "c": 0,
+   "s": "Quran, Yusuf 12:28"
+  },
+  {
+   "e": "🐄",
+   "q": "In the king's dream, what ate the seven fat cows?",
+   "o": [
+    "Lions",
+    "Seven thin cows",
+    "Birds",
+    "A flood"
+   ],
+   "c": 1,
+   "s": "Quran, Yusuf 12:43"
+  },
+  {
+   "e": "👁️",
+   "q": "What made Yaqub see again?",
+   "o": [
+    "Rain",
+    "A medicine",
+    "Yusuf's shirt",
+    "A dream"
+   ],
+   "c": 2,
+   "s": "Quran, Yusuf 12:93-96"
+  }
+ ]
 }

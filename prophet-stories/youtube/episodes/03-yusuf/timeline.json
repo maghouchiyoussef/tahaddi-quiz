@@ -10,7 +10,8 @@
  "cards": [
   {
    "i": 0,
-   "clip": "P01",
+   "clip": "03",
+   "off": 20,
    "start": 0,
    "end": 14.01,
    "chapter": "",
@@ -18,7 +19,8 @@
   },
   {
    "i": 1,
-   "clip": "P01",
+   "clip": "03",
+   "off": 24,
    "start": 14.01,
    "end": 25.37,
    "chapter": "",
@@ -74,7 +76,7 @@
   },
   {
    "i": 8,
-   "clip": "P04",
+   "clip": "PW1",
    "start": 95.36999999999999,
    "end": 106.72999999999999,
    "chapter": "The well",
@@ -82,7 +84,7 @@
   },
   {
    "i": 9,
-   "clip": "P04",
+   "clip": "PW1",
    "start": 106.72999999999999,
    "end": 119.08999999999999,
    "chapter": "The well",
@@ -106,7 +108,7 @@
   },
   {
    "i": 12,
-   "clip": "P06",
+   "clip": "P6B",
    "start": 136.09,
    "end": 146.13,
    "chapter": "In the minister's house",
@@ -162,7 +164,7 @@
   },
   {
    "i": 19,
-   "clip": "P09",
+   "clip": "P9B",
    "start": 230.26999999999998,
    "end": 235.30999999999997,
    "chapter": "The king's dream",
@@ -211,8 +213,7 @@
   },
   {
    "i": 25,
-   "clip": "P05",
-   "off": 6,
+   "clip": "P5B",
    "start": 290.51,
    "end": 297.79,
    "chapter": "The brothers come",
@@ -327,7 +328,8 @@
   },
   {
    "i": 39,
-   "clip": "P01",
+   "clip": "03",
+   "off": 28,
    "start": 399.87,
    "end": 412.91,
    "chapter": "The dream comes true",

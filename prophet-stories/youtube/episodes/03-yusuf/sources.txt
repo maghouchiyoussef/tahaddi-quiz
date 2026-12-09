@@ -1,0 +1,20 @@
+# Episode 03 – Yusuf. Quran sources are on each card (cards.json) and in youtube-en.txt.
+# Hadith: Sahih al-Bukhari 3390 (owner to check on sunnah.com).
+# Video clips (owner downloaded them from Pexels, Dec 2026; Pexels license, no credit required). Owner to add each Pexels URL.
+P02 moon at night ............ (url: ?)
+P03 sand dunes, aerial ....... (url: ?)
+P11 dunes and clouds ......... (url: ?)   used for "desert road" (P11 not sent)
+P04 old well, aerial ......... (url: ?)
+PW1 inside a stone well ...... (url: ?)   sent as "P07"
+P05 camel caravan silhouette . (url: ?)
+P5B two camels in the desert . (url: ?)
+P06 ancient ruins, columns ... (url: ?)
+P6B colonnade ................ (url: ?)
+P07 dark room, barred window . (url: ?)
+P08 cows in a field .......... (url: ?)
+P09 golden wheat ............. (url: ?)
+P9B pale wheat ............... (url: ?)
+P10 grain .................... (url: ?)
+P12 sunset over hills ........ (url: ?)
+P13 white cloth .............. (url: ?)
+# Canva library (from episode 02): 01 clouds, 02 rainbow, 03 night clouds and moon (also used instead of P01 stars), 04 green field.
