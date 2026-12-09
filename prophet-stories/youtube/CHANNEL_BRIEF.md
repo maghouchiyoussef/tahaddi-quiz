@@ -91,5 +91,6 @@ Open questions for the owner: voice (Ashraf or his own voice), next prophet (Nuh
 | Nuh long video, English + Arabic verses (Ashraf), 8:30, 16 chapters, 5-question quiz + thumbnail | PUBLISHED by the owner 2026-12-06 |
 | Quiz Short 2 (Nuh), English, voiced by Ashraf, 57 s, clips background (`shorts/quiz-2-nuh/`) | done, sent (424 credits) |
 | Yusuf long video EN + Arabic verses: voice done (6,562 credits), cards + quiz rendered, 8:16 | done (8:16), sent; 12:4 re-voiced ("ya abati", +201 credits); owner to add Pexels URLs in sources.txt |
+| Yusuf Shorts: hope (31 s) + forgive (32 s), voice reused from the long video (0 credits, `shorts/story-short.js`); quiz 3 Yusuf (60 s, 457 credits) | done, sent |
 
 Titles, descriptions and chapters for both Yunus videos were given to him in chat. English title: "Prophet Yunus (Jonah) and the Huge Fish 🐋 | Quran Story + Quiz".
