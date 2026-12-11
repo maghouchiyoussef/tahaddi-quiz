@@ -1,0 +1,733 @@
+{
+ "name": "Musa",
+ "title_sub": "From the river to the sea · Story + 5 questions",
+ "parts": 3,
+ "note": "Clips M01-M22 from Pexels (owner downloads them; script clip list). No faces.",
+ "chapters": [
+  {
+   "t": "",
+   "cards": [
+    {
+     "l": [
+      0,
+      1
+     ],
+     "clip": "M01",
+     "src": "Quran, Al-Qasas 28:7"
+    },
+    {
+     "l": [
+      2,
+      3
+     ],
+     "clip": "M01",
+     "src": "Quran, Ta-Ha 20:9",
+     "off": 6
+    },
+    {
+     "l": [
+      4,
+      4
+     ],
+     "clip": "M01",
+     "src": "Quran, Ta-Ha 20:9",
+     "title": true,
+     "off": 10
+    }
+   ]
+  },
+  {
+   "t": "A cruel king",
+   "cards": [
+    {
+     "l": [
+      5,
+      7
+     ],
+     "clip": "M02",
+     "src": "Quran, Al-Qasas 28:4"
+    },
+    {
+     "l": [
+      8,
+      8
+     ],
+     "clip": "M02",
+     "src": "Quran, Al-Qasas 28:4",
+     "off": 10
+    }
+   ]
+  },
+  {
+   "t": "Into the river",
+   "cards": [
+    {
+     "l": [
+      9,
+      11
+     ],
+     "clip": "M03",
+     "src": "Quran, Al-Qasas 28:7"
+    },
+    {
+     "l": [
+      12,
+      12
+     ],
+     "clip": "M01",
+     "src": "Quran, Al-Qasas 28:7",
+     "off": 14
+    }
+   ]
+  },
+  {
+   "t": "In Pharaoh's palace",
+   "cards": [
+    {
+     "l": [
+      13,
+      15
+     ],
+     "clip": "M04",
+     "src": "Quran, Al-Qasas 28:8"
+    },
+    {
+     "l": [
+      16,
+      18
+     ],
+     "clip": "M04",
+     "src": "Quran, Al-Qasas 28:9",
+     "off": 8
+    }
+   ]
+  },
+  {
+   "t": "Back to his mother",
+   "cards": [
+    {
+     "l": [
+      19,
+      21
+     ],
+     "clip": "M05",
+     "src": "Quran, Al-Qasas 28:10"
+    },
+    {
+     "l": [
+      22,
+      24
+     ],
+     "clip": "M05",
+     "src": "Quran, Al-Qasas 28:11",
+     "off": 6
+    },
+    {
+     "l": [
+      25,
+      26
+     ],
+     "clip": "M05",
+     "src": "Quran, Al-Qasas 28:12",
+     "off": 10
+    },
+    {
+     "l": [
+      27,
+      28
+     ],
+     "clip": "M05",
+     "src": "Quran, Al-Qasas 28:13",
+     "off": 14
+    }
+   ]
+  },
+  {
+   "t": "One strike",
+   "cards": [
+    {
+     "l": [
+      29,
+      29
+     ],
+     "clip": "M06",
+     "src": "Quran, Al-Qasas 28:14"
+    },
+    {
+     "l": [
+      30,
+      31
+     ],
+     "clip": "M06",
+     "src": "Quran, Al-Qasas 28:15",
+     "off": 4
+    },
+    {
+     "l": [
+      32,
+      34
+     ],
+     "clip": "M06",
+     "src": "Quran, Al-Qasas 28:16",
+     "off": 10
+    }
+   ]
+  },
+  {
+   "t": "Running from Egypt",
+   "cards": [
+    {
+     "l": [
+      35,
+      35
+     ],
+     "clip": "M07",
+     "src": "Quran, Al-Qasas 28:20"
+    },
+    {
+     "l": [
+      36,
+      37
+     ],
+     "clip": "M07",
+     "src": "Quran, Al-Qasas 28:21",
+     "off": 8
+    }
+   ]
+  },
+  {
+   "t": "At the well of Madyan",
+   "cards": [
+    {
+     "l": [
+      38,
+      40
+     ],
+     "clip": "M08",
+     "src": "Quran, Al-Qasas 28:23"
+    },
+    {
+     "l": [
+      41,
+      43
+     ],
+     "clip": "M08",
+     "src": "Quran, Al-Qasas 28:24",
+     "off": 10
+    }
+   ]
+  },
+  {
+   "t": "A new home",
+   "cards": [
+    {
+     "l": [
+      44,
+      46
+     ],
+     "clip": "M09",
+     "src": "Quran, Al-Qasas 28:25"
+    },
+    {
+     "l": [
+      47,
+      49
+     ],
+     "clip": "M09",
+     "src": "Quran, Al-Qasas 28:25",
+     "off": 6
+    },
+    {
+     "l": [
+      50,
+      52
+     ],
+     "clip": "M09",
+     "src": "Quran, Al-Qasas 28:26",
+     "off": 12
+    },
+    {
+     "l": [
+      53,
+      53
+     ],
+     "clip": "M09",
+     "src": "Quran, Al-Qasas 28:27-28",
+     "off": 2
+    }
+   ]
+  },
+  {
+   "t": "A fire on the mountain",
+   "cards": [
+    {
+     "l": [
+      54,
+      56
+     ],
+     "clip": "M10",
+     "src": "Quran, Al-Qasas 28:29"
+    },
+    {
+     "l": [
+      57,
+      57
+     ],
+     "clip": "M10",
+     "src": "Quran, Ta-Ha 20:10",
+     "off": 12
+    }
+   ]
+  },
+  {
+   "t": "\"I am your Lord\"",
+   "cards": [
+    {
+     "l": [
+      58,
+      60
+     ],
+     "clip": "M11",
+     "src": "Quran, Ta-Ha 20:11-12"
+    },
+    {
+     "l": [
+      61,
+      62
+     ],
+     "clip": "M11",
+     "src": "Quran, Ta-Ha 20:14",
+     "off": 10
+    }
+   ]
+  },
+  {
+   "t": "The staff and the hand",
+   "cards": [
+    {
+     "l": [
+      63,
+      65
+     ],
+     "clip": "M12",
+     "src": "Quran, Ta-Ha 20:17"
+    },
+    {
+     "l": [
+      66,
+      68
+     ],
+     "clip": "M12",
+     "src": "Quran, Ta-Ha 20:18",
+     "off": 4
+    },
+    {
+     "l": [
+      69,
+      71
+     ],
+     "clip": "M12",
+     "src": "Quran, Ta-Ha 20:19-20",
+     "off": 8
+    },
+    {
+     "l": [
+      72,
+      73
+     ],
+     "clip": "M12",
+     "src": "Quran, Ta-Ha 20:21",
+     "off": 12
+    },
+    {
+     "l": [
+      74,
+      74
+     ],
+     "clip": "M12",
+     "src": "Quran, Ta-Ha 20:22",
+     "off": 2
+    }
+   ]
+  },
+  {
+   "t": "Musa's prayer",
+   "cards": [
+    {
+     "l": [
+      75,
+      77
+     ],
+     "clip": "M13",
+     "src": "Quran, Ta-Ha 20:24"
+    },
+    {
+     "l": [
+      78,
+      80
+     ],
+     "clip": "M13",
+     "src": "Quran, Ta-Ha 20:25-28",
+     "off": 6
+    },
+    {
+     "l": [
+      81,
+      82
+     ],
+     "clip": "M13",
+     "src": "Quran, Ta-Ha 20:29-30",
+     "off": 14
+    }
+   ]
+  },
+  {
+   "t": "Speak gently",
+   "cards": [
+    {
+     "l": [
+      83,
+      85
+     ],
+     "clip": "M14",
+     "src": "Quran, Ta-Ha 20:44"
+    },
+    {
+     "l": [
+      86,
+      88
+     ],
+     "clip": "M14",
+     "src": "Quran, Ta-Ha 20:45-46",
+     "off": 10
+    }
+   ]
+  },
+  {
+   "t": "In front of Pharaoh",
+   "cards": [
+    {
+     "l": [
+      89,
+      91
+     ],
+     "clip": "M15",
+     "src": "Quran, Ash-Shu'ara 26:18"
+    },
+    {
+     "l": [
+      92,
+      94
+     ],
+     "clip": "M15",
+     "src": "Quran, Ta-Ha 20:49",
+     "off": 6
+    },
+    {
+     "l": [
+      95,
+      97
+     ],
+     "clip": "M15",
+     "src": "Quran, Ta-Ha 20:50",
+     "off": 10
+    },
+    {
+     "l": [
+      98,
+      100
+     ],
+     "clip": "M15",
+     "src": "Quran, Ash-Shu'ara 26:29-33",
+     "off": 14
+    },
+    {
+     "l": [
+      101,
+      101
+     ],
+     "clip": "M15",
+     "src": "Quran, Ash-Shu'ara 26:34-37",
+     "off": 2
+    }
+   ]
+  },
+  {
+   "t": "The day of the festival",
+   "cards": [
+    {
+     "l": [
+      102,
+      102
+     ],
+     "clip": "M16",
+     "src": "Quran, Ta-Ha 20:59 · Ash-Shu'ara 26:41-42"
+    },
+    {
+     "l": [
+      103,
+      105
+     ],
+     "clip": "M16",
+     "src": "Quran, Ta-Ha 20:65",
+     "off": 6
+    },
+    {
+     "l": [
+      106,
+      108
+     ],
+     "clip": "M16",
+     "src": "Quran, Ta-Ha 20:66",
+     "off": 12
+    },
+    {
+     "l": [
+      109,
+      111
+     ],
+     "clip": "M16",
+     "src": "Quran, Ta-Ha 20:67-69",
+     "off": 2
+    }
+   ]
+  },
+  {
+   "t": "The magicians believe",
+   "cards": [
+    {
+     "l": [
+      112,
+      114
+     ],
+     "clip": "M17",
+     "src": "Quran, Ta-Ha 20:69-70"
+    },
+    {
+     "l": [
+      115,
+      115
+     ],
+     "clip": "M17",
+     "src": "Quran, Ta-Ha 20:71",
+     "off": 8
+    },
+    {
+     "l": [
+      116,
+      118
+     ],
+     "clip": "M17",
+     "src": "Quran, Ta-Ha 20:72",
+     "off": 12
+    },
+    {
+     "l": [
+      119,
+      119
+     ],
+     "clip": "M17",
+     "src": "Quran, Ta-Ha 20:72-73",
+     "off": 4
+    }
+   ]
+  },
+  {
+   "t": "Leaving at night",
+   "cards": [
+    {
+     "l": [
+      120,
+      122
+     ],
+     "clip": "M19",
+     "src": "Quran, Ash-Shu'ara 26:52"
+    },
+    {
+     "l": [
+      123,
+      125
+     ],
+     "clip": "M19",
+     "src": "Quran, Ash-Shu'ara 26:60",
+     "off": 10
+    }
+   ]
+  },
+  {
+   "t": "In front of the sea",
+   "cards": [
+    {
+     "l": [
+      126,
+      128
+     ],
+     "clip": "M20",
+     "src": "Quran, Ash-Shu'ara 26:61"
+    },
+    {
+     "l": [
+      129,
+      131
+     ],
+     "clip": "M20",
+     "src": "Quran, Ash-Shu'ara 26:62",
+     "off": 6
+    },
+    {
+     "l": [
+      132,
+      134
+     ],
+     "clip": "M20",
+     "src": "Quran, Ash-Shu'ara 26:63",
+     "off": 12
+    }
+   ]
+  },
+  {
+   "t": "Pharaoh drowns",
+   "cards": [
+    {
+     "l": [
+      135,
+      135
+     ],
+     "clip": "M21",
+     "src": "Quran, Ash-Shu'ara 26:65-66"
+    },
+    {
+     "l": [
+      136,
+      138
+     ],
+     "clip": "M21",
+     "src": "Quran, Yunus 10:90",
+     "off": 8
+    },
+    {
+     "l": [
+      139,
+      141
+     ],
+     "clip": "M22",
+     "src": "Quran, Yunus 10:91"
+    },
+    {
+     "l": [
+      142,
+      143
+     ],
+     "clip": "M22",
+     "src": "Quran, Yunus 10:92",
+     "off": 8
+    }
+   ]
+  },
+  {
+   "t": "The day of Ashura",
+   "cards": [
+    {
+     "l": [
+      144,
+      144
+     ],
+     "clip": "M22",
+     "src": "Sahih al-Bukhari 2004 · Sahih Muslim 1130",
+     "off": 14
+    }
+   ]
+  },
+  {
+   "t": "Lessons",
+   "cards": [
+    {
+     "l": [
+      145,
+      148
+     ],
+     "clip": "M14",
+     "src": "Quran, Al-Qasas 28:7 · Ta-Ha 20:44",
+     "lessons": true,
+     "off": 4
+    },
+    {
+     "l": [
+      149,
+      150
+     ],
+     "clip": "M14",
+     "src": "Quran, Ash-Shu'ara 26:62",
+     "off": 14
+    }
+   ]
+  }
+ ],
+ "quiz_intro_line": 151,
+ "end_lines": [
+  152,
+  153
+ ],
+ "quiz": [
+  {
+   "e": "🌊",
+   "q": "Where did Musa's mother put him?",
+   "o": [
+    "In a cave",
+    "In the river",
+    "In a well",
+    "On a mountain"
+   ],
+   "c": 1,
+   "s": "Quran, Al-Qasas 28:7"
+  },
+  {
+   "e": "🏛️",
+   "q": "Who said \"Do not kill him\"?",
+   "o": [
+    "Pharaoh's wife",
+    "His sister",
+    "A minister",
+    "A shepherd"
+   ],
+   "c": 0,
+   "s": "Quran, Al-Qasas 28:9"
+  },
+  {
+   "e": "⛰️",
+   "q": "What did God tell Musa to take off in the sacred valley?",
+   "o": [
+    "His cloak",
+    "His ring",
+    "His sandals",
+    "His turban"
+   ],
+   "c": 2,
+   "s": "Quran, Ta-Ha 20:12"
+  },
+  {
+   "e": "🤝",
+   "q": "Who did Musa ask God to send with him?",
+   "o": [
+    "Yusuf",
+    "Harun, his brother",
+    "The old man of Madyan",
+    "Yaqub"
+   ],
+   "c": 1,
+   "s": "Quran, Ta-Ha 20:29-30"
+  },
+  {
+   "e": "🌊",
+   "q": "What did Musa strike the sea with?",
+   "o": [
+    "A stone",
+    "His hand",
+    "His staff",
+    "A sword"
+   ],
+   "c": 2,
+   "s": "Quran, Ash-Shu'ara 26:63"
+  }
+ ]
+}

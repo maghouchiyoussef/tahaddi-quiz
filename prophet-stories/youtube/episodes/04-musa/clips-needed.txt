@@ -1,0 +1,23 @@
+# Musa episode: clips from Pexels (https://www.pexels.com/videos/). Landscape, 1080p+, 10-30 s, no faces, no text, no religious symbols.
+# Name each file with its code (M01.mp4 ...) and keep its Pexels URL for sources.txt.
+M01 river at dawn, reeds            -> hook, into the river
+M02 ancient Egyptian ruins sunset   -> a cruel king
+M03 small basket on calm water      -> into the river
+M04 palace hall with columns        -> in Pharaoh's palace
+M05 morning light through a window  -> back to his mother
+M06 old city street at night        -> one strike
+M07 desert path at dusk             -> running from Egypt
+M08 desert well, sheep far away     -> the well of Madyan
+M09 tent or stone house in desert   -> a new home
+M10 mountain at night, small fire   -> a fire on the mountain
+M11 valley, soft light, stars       -> "I am your Lord"
+M12 wooden staff on sand            -> the staff and the hand
+M13 clouds over mountains           -> Musa's prayer
+M14 calm river                      -> speak gently, lessons
+M15 empty throne room / palace      -> in front of Pharaoh (optional: M04 is used if missing)
+M16 empty square at morning         -> the day of the festival
+M17 bright sunrise                  -> the magicians believe
+M19 desert at night, moon           -> leaving at night
+M20 big waves on a wide sea         -> in front of the sea
+M21 waves crashing, dark sky        -> Pharaoh drowns
+M22 calm sea at sunset              -> Pharaoh drowns, Ashura
