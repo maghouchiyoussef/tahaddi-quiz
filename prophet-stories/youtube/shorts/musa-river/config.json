@@ -1,0 +1,7 @@
+{"out":"short-musa-river-en",
+ "voice":"../../episodes/04-musa/audio/part1.wav","lines":"../../episodes/04-musa/audio/lines1.json",
+ "hook":{"emo":"🧺","big":"She put her baby<br>in the river…","sub":"Why would a mother do that?"},
+ "cards":[
+  {"l":[9,11],"clip":"../../episodes/04-musa/clips/n/M03.mp4","off":0,"src":"Quran, Al-Qasas 28:7"},
+  {"l":[12,12],"clip":"../../episodes/04-musa/clips/n/M01.mp4","off":2,"src":"Quran, Al-Qasas 28:7"}],
+ "end":{"emo":"🤲","big":"Trust the promise of God","sub":"Full story of Prophet Musa (14 min)<br>on our channel ▶️","clip":"../../episodes/04-musa/clips/n/M14.mp4","off":3}}

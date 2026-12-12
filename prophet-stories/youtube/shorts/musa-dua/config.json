@@ -1,0 +1,7 @@
+{"out":"short-musa-dua-en",
+ "voice":"../../episodes/04-musa/audio/part2.wav","lines":"../../episodes/04-musa/audio/lines2.json",
+ "hook":{"emo":"🤲","big":"Scared of a hard task?","sub":"Say the dua of Prophet Musa"},
+ "cards":[
+  {"l":[31,33],"clip":"../../episodes/04-musa/clips/n/M13.mp4","off":0,"src":"Quran, Ta-Ha 20:24"},
+  {"l":[34,36],"clip":"../../episodes/04-musa/clips/n/M13.mp4","off":4,"src":"Quran, Ta-Ha 20:25-28"}],
+ "end":{"emo":"✨","big":"My Lord, open my chest","sub":"Full story of Prophet Musa (14 min)<br>on our channel ▶️","clip":"../../episodes/04-musa/clips/n/M17.mp4","off":2}}

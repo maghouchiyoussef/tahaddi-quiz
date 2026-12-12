@@ -1,0 +1,8 @@
+{"out":"short-musa-sea-en",
+ "voice":"../../episodes/04-musa/audio/part3.wav","lines":"../../episodes/04-musa/audio/lines3.json",
+ "hook":{"emo":"🌊","big":"The sea in front.<br>The army behind.","sub":"What did Prophet Musa say?"},
+ "cards":[
+  {"l":[24,26],"clip":"../../episodes/04-musa/clips/n/M20.mp4","off":0,"src":"Quran, Ash-Shu'ara 26:61"},
+  {"l":[27,29],"clip":"../../episodes/04-musa/clips/n/M20.mp4","off":10,"src":"Quran, Ash-Shu'ara 26:62"},
+  {"l":[30,32],"clip":"../../episodes/04-musa/clips/n/M21.mp4","off":0,"src":"Quran, Ash-Shu'ara 26:63"}],
+ "end":{"emo":"🤍","big":"My Lord is with me","sub":"Full story of Prophet Musa (14 min)<br>on our channel ▶️","clip":"../../episodes/04-musa/clips/n/M22.mp4","off":0}}
