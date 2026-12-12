@@ -29,13 +29,49 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew --no-daemon bundleRelease assembleDebug
+      - name: Sign release bundle (only if secrets exist)
+        env:
+          KS_B64: ${{ secrets.TAHADDI_KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.TAHADDI_KEYSTORE_PASSWORD }}
+          KS_ALIAS: ${{ secrets.TAHADDI_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.TAHADDI_KEY_PASSWORD }}
+        run: |
+          mkdir -p out
+          cp app/android/app/build/outputs/bundle/release/app-release.aab out/tahaddi-unsigned.aab
+          cp app/android/app/build/outputs/apk/debug/app-debug.apk out/tahaddi-debug.apk
+          if [ -z "$KS_B64" ]; then
+            echo "No TAHADDI_KEYSTORE_BASE64 secret: signed bundle skipped"
+            exit 0
+          fi
+          # keep only base64 characters (removes spaces, line breaks, quotes)
+          CLEAN=$(printf '%s' "$KS_B64" | tr -cd 'A-Za-z0-9+/=')
+          ALIAS=$(printf '%s' "$KS_ALIAS" | tr -d '\r\n' | sed -e 's/^ *//' -e 's/ *$//')
+          [ -n "$KEY_PASS" ] || KEY_PASS="$KS_PASS"
+          if [ ${#CLEAN} -lt 1000 ]; then
+            echo "::warning::TAHADDI_KEYSTORE_BASE64 is too short (${#CLEAN} chars). Paste the base64 text of the .jks file, not its name."
+            echo "base64 too short" > out/SIGNING_FAILED
+          elif ! printf '%s' "$CLEAN" | base64 -d > ks.jks 2>/dev/null; then
+            echo "::warning::TAHADDI_KEYSTORE_BASE64 is not valid base64."
+            echo "invalid base64" > out/SIGNING_FAILED
+          else
+            cp out/tahaddi-unsigned.aab out/tahaddi-release-signed.aab
+            # try the key password first, then the keystore password (PKCS12 keystores use one password)
+            if jarsigner -keystore ks.jks -storepass "$KS_PASS" -keypass "$KEY_PASS" -sigalg SHA256withRSA -digestalg SHA-256 out/tahaddi-release-signed.aab "$ALIAS" \
+               || jarsigner -keystore ks.jks -storepass "$KS_PASS" -keypass "$KS_PASS" -sigalg SHA256withRSA -digestalg SHA-256 out/tahaddi-release-signed.aab "$ALIAS"; then
+              echo "signed" > out/SIGNED
+              # public certificate fingerprints, to compare with Play Console > App integrity > Upload key certificate
+              keytool -list -v -keystore ks.jks -storepass "$KS_PASS" -alias "$ALIAS" 2>/dev/null | grep -E "SHA1:|SHA256:" > out/UPLOAD_CERT_FINGERPRINT || true
+            else
+              echo "::warning::jarsigner failed: check TAHADDI_KEYSTORE_PASSWORD, TAHADDI_KEY_ALIAS and TAHADDI_KEY_PASSWORD"
+              rm -f out/tahaddi-release-signed.aab
+              echo "jarsigner failed (password or alias)" > out/SIGNING_FAILED
+            fi
+          fi
+          rm -f ks.jks
       - name: Publish build to "builds" branch
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir out
-          cp app/android/app/build/outputs/bundle/release/app-release.aab out/tahaddi-unsigned.aab
-          cp app/android/app/build/outputs/apk/debug/app-debug.apk out/tahaddi-debug.apk
           echo "${{ github.run_number }}" > out/BUILD
           cd out
           git init -q -b builds
