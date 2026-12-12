@@ -4,4 +4,4 @@ Hadith: Sahih al-Bukhari 2004 · Sahih Muslim 1130 (Ashura) — owner to double-
 Voice: ElevenLabs flow k8YnpJGdRu59MC4wN6Xc, voice Ashraf, approved by owner
 Fonts: IBM Plex Sans Arabic (OFL), Amiri Quran (OFL)
 Thumbnail: original SVG drawing (sea split + staff), no faces
-Clips M01-M22: Pexels (URLs: owner to send) — see clips-needed.txt
+Clips M01-M22: Pexels (URLs: owner to send) — see clips-needed.txt. M03 and M15 not found: M03 = M01 flipped, M15 = M05 flipped. M22 cut to first 9 s.
