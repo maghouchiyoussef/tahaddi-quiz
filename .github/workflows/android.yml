@@ -44,7 +44,8 @@ jobs:
             exit 0
           fi
           # keep only base64 characters (removes spaces, line breaks, quotes)
-          CLEAN=$(printf '%s' "$KS_B64" | tr -cd 'A-Za-z0-9+/=')
+          # drops "-----BEGIN/END-----" lines (certutil output) too
+          CLEAN=$(printf '%s\n' "$KS_B64" | grep -v -- '-----' | tr -cd 'A-Za-z0-9+/=')
           ALIAS=$(printf '%s' "$KS_ALIAS" | tr -d '\r\n' | sed -e 's/^ *//' -e 's/ *$//')
           [ -n "$KEY_PASS" ] || KEY_PASS="$KS_PASS"
           if [ ${#CLEAN} -lt 1000 ]; then
