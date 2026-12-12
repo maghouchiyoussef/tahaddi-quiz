@@ -96,4 +96,5 @@ Open questions for the owner: voice (Ashraf or his own voice), next prophet (Nuh
 Titles, descriptions and chapters for both Yunus videos were given to him in chat. English title: "Prophet Yunus (Jonah) and the Huge Fish 🐋 | Quran Story + Quiz".
 
 ## Next
-- Musa (Moses) long video built 2026-12-12: episodes/04-musa/out/musa-en.mp4 (14:28), 3 voice parts (ElevenLabs flow k8YnpJGdRu59MC4wN6Xc), 19 Pexels clips from owner; M03 = M01 flipped, M15 = M05 flipped (owner said no to Higgsfield); M22 cut to 9 s (plane trail). Owner publishes. Pexels URLs still to add to sources.txt. Next: 2 story Shorts + 1 quiz Short (ask price first).
+- Musa (Moses) long video built 2026-12-12: episodes/04-musa/out/musa-en.mp4 (14:28), 3 voice parts (ElevenLabs flow k8YnpJGdRu59MC4wN6Xc), 19 Pexels clips from owner; M03 = M01 flipped, M15 = M05 flipped (owner said no to Higgsfield); M22 cut to 9 s (plane trail). Owner publishes. Pexels URLs still to add to sources.txt. 
+- Musa Shorts done 2026-12-12: story Shorts musa-river, musa-sea, musa-dua (reused voice, 0 credits); quiz Shorts quiz-4-musa (61 s) and quiz-5-musa (59 s), voice 450 credits (owner approved). Thumbnail v2 for the long video: Higgsfield image (2 credits). M03/M15 clips from owner (Canva). Owner publishes all.
