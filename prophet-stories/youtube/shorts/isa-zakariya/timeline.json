@@ -1,0 +1,33 @@
+{
+ "T": 45.42,
+ "H": 3,
+ "a0": 128.66,
+ "a1": 166.78,
+ "ES": 41.42,
+ "bg": [
+  {
+   "clip": "../../episodes/05-isa/clips/n/J04.mp4",
+   "off": 0,
+   "start": 0,
+   "end": 3
+  },
+  {
+   "clip": "../../episodes/05-isa/clips/n/J04.mp4",
+   "off": 0,
+   "start": 3,
+   "end": 21.389999999999993
+  },
+  {
+   "clip": "../../episodes/05-isa/clips/n/J05.mp4",
+   "off": 0,
+   "start": 21.389999999999993,
+   "end": 41.42
+  },
+  {
+   "clip": "../../episodes/05-isa/clips/n/J14.mp4",
+   "off": 0,
+   "start": 41.42,
+   "end": 45.42
+  }
+ ]
+}
