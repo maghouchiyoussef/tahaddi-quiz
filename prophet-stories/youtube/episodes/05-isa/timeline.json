@@ -1,0 +1,474 @@
+{
+ "V0": 0.8,
+ "P2": 443.32,
+ "CUT": 150.12,
+ "POFF": [
+  0.8,
+  235.58,
+  443.32
+ ],
+ "NPART": 3,
+ "QI": 588.21,
+ "QS": 593.84,
+ "QE": 631.34,
+ "TAIL": 631.64,
+ "T": 643.38,
+ "cards": [
+  {
+   "i": 0,
+   "clip": "J01",
+   "start": 0,
+   "end": 10.81,
+   "chapter": "",
+   "first": true
+  },
+  {
+   "i": 1,
+   "clip": "J01",
+   "off": 6,
+   "start": 10.81,
+   "end": 22.21,
+   "chapter": "",
+   "first": false
+  },
+  {
+   "i": 2,
+   "clip": "J01",
+   "off": 12,
+   "start": 22.21,
+   "end": 27.37,
+   "chapter": "",
+   "first": false
+  },
+  {
+   "i": 3,
+   "clip": "J02",
+   "start": 27.37,
+   "end": 48.41,
+   "chapter": "A promise before birth",
+   "first": true
+  },
+  {
+   "i": 4,
+   "clip": "J02",
+   "start": 48.41,
+   "end": 65.92999999999999,
+   "chapter": "A promise before birth",
+   "first": false
+  },
+  {
+   "i": 5,
+   "clip": "J02",
+   "start": 65.92999999999999,
+   "end": 83.77,
+   "chapter": "A promise before birth",
+   "first": false
+  },
+  {
+   "i": 6,
+   "clip": "J02",
+   "start": 83.77,
+   "end": 94.52999999999999,
+   "chapter": "A promise before birth",
+   "first": false
+  },
+  {
+   "i": 7,
+   "clip": "J03",
+   "start": 94.52999999999999,
+   "end": 110.80999999999999,
+   "chapter": "Food from God",
+   "first": true
+  },
+  {
+   "i": 8,
+   "clip": "J03",
+   "start": 110.80999999999999,
+   "end": 129.41,
+   "chapter": "Food from God",
+   "first": false
+  },
+  {
+   "i": 9,
+   "clip": "J04",
+   "start": 129.41,
+   "end": 147.85,
+   "chapter": "The prayer of Zakariya",
+   "first": true
+  },
+  {
+   "i": 10,
+   "clip": "J04",
+   "start": 147.85,
+   "end": 167.21,
+   "chapter": "The prayer of Zakariya",
+   "first": false
+  },
+  {
+   "i": 11,
+   "clip": "J05",
+   "start": 167.21,
+   "end": 183.29,
+   "chapter": "Chosen above all women",
+   "first": true
+  },
+  {
+   "i": 12,
+   "clip": "J06",
+   "start": 183.29,
+   "end": 191.45000000000002,
+   "chapter": "The angel",
+   "first": true
+  },
+  {
+   "i": 13,
+   "clip": "J06",
+   "start": 191.45000000000002,
+   "end": 202.57,
+   "chapter": "The angel",
+   "first": false
+  },
+  {
+   "i": 14,
+   "clip": "J06",
+   "start": 202.57,
+   "end": 213.05,
+   "chapter": "The angel",
+   "first": false
+  },
+  {
+   "i": 15,
+   "clip": "J06",
+   "start": 213.05,
+   "end": 225.13,
+   "chapter": "The angel",
+   "first": false
+  },
+  {
+   "i": 16,
+   "clip": "J06",
+   "start": 225.13,
+   "end": 235.43,
+   "chapter": "The angel",
+   "first": false
+  },
+  {
+   "i": 17,
+   "clip": "J07",
+   "start": 235.43,
+   "end": 254.23000000000002,
+   "chapter": "Under the palm tree",
+   "first": true
+  },
+  {
+   "i": 18,
+   "clip": "J07",
+   "start": 254.23000000000002,
+   "end": 264.55,
+   "chapter": "Under the palm tree",
+   "first": false
+  },
+  {
+   "i": 19,
+   "clip": "J07",
+   "start": 264.55,
+   "end": 275.39000000000004,
+   "chapter": "Under the palm tree",
+   "first": false
+  },
+  {
+   "i": 20,
+   "clip": "J07",
+   "start": 275.39000000000004,
+   "end": 289.19000000000005,
+   "chapter": "Under the palm tree",
+   "first": false
+  },
+  {
+   "i": 21,
+   "clip": "J08",
+   "start": 289.19000000000005,
+   "end": 299.43000000000006,
+   "chapter": "Back to her people",
+   "first": true
+  },
+  {
+   "i": 22,
+   "clip": "J08",
+   "start": 299.43000000000006,
+   "end": 310.95000000000005,
+   "chapter": "Back to her people",
+   "first": false
+  },
+  {
+   "i": 23,
+   "clip": "J08",
+   "start": 310.95000000000005,
+   "end": 322.63000000000005,
+   "chapter": "Back to her people",
+   "first": false
+  },
+  {
+   "i": 24,
+   "clip": "J09",
+   "start": 322.63000000000005,
+   "end": 334.67,
+   "chapter": "The baby speaks",
+   "first": true
+  },
+  {
+   "i": 25,
+   "clip": "J09",
+   "start": 334.67,
+   "end": 347.79,
+   "chapter": "The baby speaks",
+   "first": false
+  },
+  {
+   "i": 26,
+   "clip": "J09",
+   "start": 347.79,
+   "end": 356.44300000000004,
+   "chapter": "The baby speaks",
+   "first": false
+  },
+  {
+   "i": 27,
+   "clip": "J09",
+   "start": 356.44300000000004,
+   "end": 373.19000000000005,
+   "chapter": "The baby speaks",
+   "first": false
+  },
+  {
+   "i": 28,
+   "clip": "J10",
+   "start": 373.19000000000005,
+   "end": 394.55000000000007,
+   "chapter": "Like Adam",
+   "first": true
+  },
+  {
+   "i": 29,
+   "clip": "J10",
+   "start": 394.55000000000007,
+   "end": 402.95000000000005,
+   "chapter": "Like Adam",
+   "first": false
+  },
+  {
+   "i": 30,
+   "clip": "J11",
+   "start": 402.95000000000005,
+   "end": 423.91,
+   "chapter": "Signs by the permission of God",
+   "first": true
+  },
+  {
+   "i": 31,
+   "clip": "J11",
+   "start": 423.91,
+   "end": 443.17,
+   "chapter": "Signs by the permission of God",
+   "first": false
+  },
+  {
+   "i": 32,
+   "clip": "J12",
+   "start": 443.17,
+   "end": 450.97,
+   "chapter": "The helpers",
+   "first": true
+  },
+  {
+   "i": 33,
+   "clip": "J12",
+   "start": 450.97,
+   "end": 465.57,
+   "chapter": "The helpers",
+   "first": false
+  },
+  {
+   "i": 34,
+   "clip": "J13",
+   "start": 465.57,
+   "end": 479.65000000000003,
+   "chapter": "The table from the sky",
+   "first": true
+  },
+  {
+   "i": 35,
+   "clip": "J13",
+   "start": 479.65000000000003,
+   "end": 506.85,
+   "chapter": "The table from the sky",
+   "first": false
+  },
+  {
+   "i": 36,
+   "clip": "J13",
+   "start": 506.85,
+   "end": 511.97,
+   "chapter": "The table from the sky",
+   "first": false
+  },
+  {
+   "i": 37,
+   "clip": "J14",
+   "start": 511.97,
+   "end": 529.89,
+   "chapter": "Good news of a messenger",
+   "first": true
+  },
+  {
+   "i": 38,
+   "clip": "J15",
+   "start": 529.89,
+   "end": 543.49,
+   "chapter": "Raised up",
+   "first": true
+  },
+  {
+   "i": 39,
+   "clip": "J15",
+   "start": 543.49,
+   "end": 553.97,
+   "chapter": "Raised up",
+   "first": false
+  },
+  {
+   "i": 40,
+   "clip": "J15",
+   "start": 553.97,
+   "end": 562.69,
+   "chapter": "Raised up",
+   "first": false
+  },
+  {
+   "i": 41,
+   "clip": "J16",
+   "start": 562.69,
+   "end": 574.0500000000001,
+   "chapter": "Lessons",
+   "first": true
+  },
+  {
+   "i": 42,
+   "clip": "J16",
+   "start": 574.0500000000001,
+   "end": 588.21,
+   "chapter": "Lessons",
+   "first": false
+  }
+ ],
+ "cues": [
+  [
+   "whoosh",
+   588.21
+  ],
+  [
+   "tick",
+   594.74
+  ],
+  [
+   "tick",
+   595.74
+  ],
+  [
+   "tick",
+   596.74
+  ],
+  [
+   "tick",
+   597.74
+  ],
+  [
+   "ding",
+   598.44
+  ],
+  [
+   "tick",
+   602.24
+  ],
+  [
+   "tick",
+   603.24
+  ],
+  [
+   "tick",
+   604.24
+  ],
+  [
+   "tick",
+   605.24
+  ],
+  [
+   "ding",
+   605.94
+  ],
+  [
+   "tick",
+   609.74
+  ],
+  [
+   "tick",
+   610.74
+  ],
+  [
+   "tick",
+   611.74
+  ],
+  [
+   "tick",
+   612.74
+  ],
+  [
+   "ding",
+   613.44
+  ],
+  [
+   "tick",
+   617.24
+  ],
+  [
+   "tick",
+   618.24
+  ],
+  [
+   "tick",
+   619.24
+  ],
+  [
+   "tick",
+   620.24
+  ],
+  [
+   "ding",
+   620.94
+  ],
+  [
+   "tick",
+   624.74
+  ],
+  [
+   "tick",
+   625.74
+  ],
+  [
+   "tick",
+   626.74
+  ],
+  [
+   "tick",
+   627.74
+  ],
+  [
+   "ding",
+   628.44
+  ],
+  [
+   "win",
+   631.34
+  ]
+ ]
+}
