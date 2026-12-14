@@ -1,0 +1,502 @@
+{
+ "name": "Isa",
+ "title_sub": "and his mother Maryam · Story + 5 questions",
+ "parts": 3,
+ "note": "Clips J01-J16 from Pexels (owner downloads them; list in clips-needed.txt). No faces, no crosses, no churches.",
+ "chapters": [
+  {
+   "t": "",
+   "cards": [
+    {
+     "l": [
+      0,
+      0
+     ],
+     "clip": "J01",
+     "src": "Quran, Maryam 19:16"
+    },
+    {
+     "l": [
+      1,
+      1
+     ],
+     "clip": "J01",
+     "src": "Quran, Maryam 19:16",
+     "title": true,
+     "off": 6
+    },
+    {
+     "l": [
+      2,
+      3
+     ],
+     "clip": "J01",
+     "src": "Quran, Maryam 19:16",
+     "off": 12
+    }
+   ]
+  },
+  {
+   "t": "A promise before birth",
+   "cards": [
+    {
+     "l": [
+      4,
+      6
+     ],
+     "clip": "J02",
+     "src": "Quran, Al Imran 3:33"
+    },
+    {
+     "l": [
+      7,
+      9
+     ],
+     "clip": "J02",
+     "src": "Quran, Al Imran 3:35"
+    },
+    {
+     "l": [
+      10,
+      12
+     ],
+     "clip": "J02",
+     "src": "Quran, Al Imran 3:36"
+    },
+    {
+     "l": [
+      13,
+      13
+     ],
+     "clip": "J02",
+     "src": "Sahih al-Bukhari 3431 · Sahih Muslim 2366"
+    }
+   ]
+  },
+  {
+   "t": "Food from God",
+   "cards": [
+    {
+     "l": [
+      14,
+      15
+     ],
+     "clip": "J03",
+     "src": "Quran, Al Imran 3:37"
+    },
+    {
+     "l": [
+      16,
+      18
+     ],
+     "clip": "J03",
+     "src": "Quran, Al Imran 3:37"
+    }
+   ]
+  },
+  {
+   "t": "The prayer of Zakariya",
+   "cards": [
+    {
+     "l": [
+      19,
+      21
+     ],
+     "clip": "J04",
+     "src": "Quran, Al Imran 3:38"
+    },
+    {
+     "l": [
+      22,
+      25
+     ],
+     "clip": "J04",
+     "src": "Quran, Maryam 19:7"
+    }
+   ]
+  },
+  {
+   "t": "Chosen above all women",
+   "cards": [
+    {
+     "l": [
+      26,
+      28
+     ],
+     "clip": "J05",
+     "src": "Quran, Al Imran 3:42"
+    }
+   ]
+  },
+  {
+   "t": "The angel",
+   "cards": [
+    {
+     "l": [
+      29,
+      29
+     ],
+     "clip": "J06",
+     "src": "Quran, Maryam 19:16-17"
+    },
+    {
+     "l": [
+      30,
+      32
+     ],
+     "clip": "J06",
+     "src": "Quran, Maryam 19:18"
+    },
+    {
+     "l": [
+      33,
+      35
+     ],
+     "clip": "J06",
+     "src": "Quran, Maryam 19:19"
+    },
+    {
+     "l": [
+      36,
+      37
+     ],
+     "clip": "J06",
+     "src": "Quran, Maryam 19:20"
+    },
+    {
+     "l": [
+      38,
+      39
+     ],
+     "clip": "J06",
+     "src": "Quran, Maryam 19:21"
+    }
+   ]
+  },
+  {
+   "t": "Under the palm tree",
+   "cards": [
+    {
+     "l": [
+      40,
+      42
+     ],
+     "clip": "J07",
+     "src": "Quran, Maryam 19:22-23"
+    },
+    {
+     "l": [
+      43,
+      45
+     ],
+     "clip": "J07",
+     "src": "Quran, Maryam 19:24"
+    },
+    {
+     "l": [
+      46,
+      47
+     ],
+     "clip": "J07",
+     "src": "Quran, Maryam 19:25"
+    },
+    {
+     "l": [
+      48,
+      50
+     ],
+     "clip": "J07",
+     "src": "Quran, Maryam 19:26"
+    }
+   ]
+  },
+  {
+   "t": "Back to her people",
+   "cards": [
+    {
+     "l": [
+      51,
+      53
+     ],
+     "clip": "J08",
+     "src": "Quran, Maryam 19:27"
+    },
+    {
+     "l": [
+      54,
+      55
+     ],
+     "clip": "J08",
+     "src": "Quran, Maryam 19:28"
+    },
+    {
+     "l": [
+      56,
+      58
+     ],
+     "clip": "J08",
+     "src": "Quran, Maryam 19:26, 19:29"
+    }
+   ]
+  },
+  {
+   "t": "The baby speaks",
+   "cards": [
+    {
+     "l": [
+      59,
+      61
+     ],
+     "clip": "J09",
+     "src": "Quran, Maryam 19:30"
+    },
+    {
+     "l": [
+      62,
+      63
+     ],
+     "clip": "J09",
+     "src": "Quran, Maryam 19:31"
+    },
+    {
+     "l": [
+      64,
+      65
+     ],
+     "clip": "J09",
+     "src": "Quran, Maryam 19:32"
+    },
+    {
+     "l": [
+      66,
+      68
+     ],
+     "clip": "J09",
+     "src": "Quran, Maryam 19:33"
+    }
+   ]
+  },
+  {
+   "t": "Like Adam",
+   "cards": [
+    {
+     "l": [
+      69,
+      71
+     ],
+     "clip": "J10",
+     "src": "Quran, Al Imran 3:59"
+    },
+    {
+     "l": [
+      72,
+      72
+     ],
+     "clip": "J10",
+     "src": "Quran, Al Imran 3:59"
+    }
+   ]
+  },
+  {
+   "t": "Signs by the permission of God",
+   "cards": [
+    {
+     "l": [
+      73,
+      75
+     ],
+     "clip": "J11",
+     "src": "Quran, Al Imran 3:49"
+    },
+    {
+     "l": [
+      76,
+      78
+     ],
+     "clip": "J11",
+     "src": "Quran, Al Imran 3:49"
+    }
+   ]
+  },
+  {
+   "t": "The helpers",
+   "cards": [
+    {
+     "l": [
+      79,
+      81
+     ],
+     "clip": "J12",
+     "src": "Quran, Al Imran 3:52"
+    },
+    {
+     "l": [
+      82,
+      83
+     ],
+     "clip": "J12",
+     "src": "Quran, Al Imran 3:52"
+    }
+   ]
+  },
+  {
+   "t": "The table from the sky",
+   "cards": [
+    {
+     "l": [
+      84,
+      86
+     ],
+     "clip": "J13",
+     "src": "Quran, Al-Ma'idah 5:112"
+    },
+    {
+     "l": [
+      87,
+      89
+     ],
+     "clip": "J13",
+     "src": "Quran, Al-Ma'idah 5:114"
+    },
+    {
+     "l": [
+      90,
+      90
+     ],
+     "clip": "J13",
+     "src": "Quran, Al-Ma'idah 5:114"
+    }
+   ]
+  },
+  {
+   "t": "Good news of a messenger",
+   "cards": [
+    {
+     "l": [
+      91,
+      94
+     ],
+     "clip": "J14",
+     "src": "Quran, As-Saff 61:6"
+    }
+   ]
+  },
+  {
+   "t": "Raised up",
+   "cards": [
+    {
+     "l": [
+      95,
+      97
+     ],
+     "clip": "J15",
+     "src": "Quran, An-Nisa 4:157"
+    },
+    {
+     "l": [
+      98,
+      99
+     ],
+     "clip": "J15",
+     "src": "Quran, An-Nisa 4:158"
+    },
+    {
+     "l": [
+      100,
+      100
+     ],
+     "clip": "J15",
+     "src": "Sahih al-Bukhari 3448 · Sahih Muslim 155"
+    }
+   ]
+  },
+  {
+   "t": "Lessons",
+   "cards": [
+    {
+     "l": [
+      101,
+      102
+     ],
+     "clip": "J16",
+     "src": "Quran, Maryam 19:25"
+    },
+    {
+     "l": [
+      103,
+      104
+     ],
+     "clip": "J16",
+     "src": "Quran, Al Imran 3:38 · Maryam 19:30"
+    }
+   ]
+  }
+ ],
+ "quiz_intro_line": 105,
+ "end_lines": [
+  106,
+  107
+ ],
+ "quiz": [
+  {
+   "e": "👴",
+   "q": "Who took care of Maryam when she was young?",
+   "o": [
+    "Zakariya",
+    "Yahya",
+    "Harun",
+    "Imran"
+   ],
+   "c": 0,
+   "s": "Quran, Al Imran 3:37"
+  },
+  {
+   "e": "🌴",
+   "q": "What did Maryam shake to get fresh dates?",
+   "o": [
+    "A door",
+    "A palm tree",
+    "A bag",
+    "A rope"
+   ],
+   "c": 1,
+   "s": "Quran, Maryam 19:25"
+  },
+  {
+   "e": "👶",
+   "q": "What were the first words of baby Isa?",
+   "o": [
+    "\"Peace on you\"",
+    "\"I am hungry\"",
+    "\"I am the servant of God\"",
+    "\"Mother\""
+   ],
+   "c": 2,
+   "s": "Quran, Maryam 19:30"
+  },
+  {
+   "e": "🏺",
+   "q": "In the Quran, Isa is like whom in the sight of God?",
+   "o": [
+    "Musa",
+    "Ibrahim",
+    "Nuh",
+    "Adam"
+   ],
+   "c": 3,
+   "s": "Quran, Al Imran 3:59"
+  },
+  {
+   "e": "🍞",
+   "q": "What did the disciples ask Isa for?",
+   "o": [
+    "Gold",
+    "A table of food from the sky",
+    "A house",
+    "Rain"
+   ],
+   "c": 1,
+   "s": "Quran, Al-Ma'idah 5:112"
+  }
+ ]
+}
