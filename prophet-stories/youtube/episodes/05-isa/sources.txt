@@ -3,4 +3,10 @@ Quran: Maryam 19:7, 16-33 · Al Imran 3:33, 35-38, 42, 49, 52, 59 · Al-Ma'idah 
 Hadith: Sahih al-Bukhari 3431 · Sahih Muslim 2366 (Maryam and her son) · Sahih al-Bukhari 3448 · Sahih Muslim 155 (Isa comes down) — owner to check numbers
 Voice: ElevenLabs flow 2XVulc35pVYENSWS30AI, voice Ashraf, approved by owner (2026-12-14). Part 2 English softened (19:22-23) after the ElevenLabs filter blocked it.
 Fonts: IBM Plex Sans Arabic (OFL), Amiri Quran (OFL)
-Clips J01-J16: Pexels (URLs: owner to send) — see clips-needed.txt
+Clips (Pixabay, Pixabay Content License):
+J01 + J16 palm leaves at sunset: https://pixabay.com/videos/id-218714/
+J03 date palm with dates: https://pixabay.com/videos/id-136384/
+J07 lone palm in the dunes: https://pixabay.com/videos/id-92837/
+J11 white egrets flying: https://pixabay.com/videos/id-43612/
+J13 bread on a wooden table: https://pixabay.com/videos/id-63067/
+Reused from earlier episodes (see their sources.txt): J02=Musa M05, J04=M11, J05=M17, J06=M07, J08=M16, J10=M12, J14=M22, J15=M13; J09=Yusuf P13; J12=Nuh 04 green field (Canva).
