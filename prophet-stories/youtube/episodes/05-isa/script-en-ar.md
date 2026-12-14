@@ -75,9 +75,9 @@ He said: "It will be so. Your Lord says: it is easy for Me."
 > Quran, Maryam 19:21
 
 ## 6. Under the palm tree  (clip: J07 lone palm tree in the desert)
-She carried the child, and went to a far place. The pain of birth brought her to the trunk of a palm tree. She said:
+She carried the child, and went to a far place. When the time of birth came, it brought her to the trunk of a palm tree. She said:
 يَا لَيْتَنِي مِتُّ قَبْلَ هَٰذَا وَكُنتُ نَسْيًا مَّنسِيًّا
-"I wish I had died before this, and been forgotten completely."
+"If only I had passed away before this, and been completely forgotten."
 > Quran, Maryam 19:22-23
 Then a voice called her from below:
 أَلَّا تَحْزَنِي قَدْ جَعَلَ رَبُّكِ تَحْتَكِ سَرِيًّا
