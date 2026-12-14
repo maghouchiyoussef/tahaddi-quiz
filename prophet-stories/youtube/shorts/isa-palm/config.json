@@ -1,0 +1,9 @@
+{"out":"short-isa-palm-en",
+ "voice":"../../episodes/05-isa/audio/part2.wav","lines":"../../episodes/05-isa/audio/lines2.json",
+ "hook":{"emo":"🌴","big":"Alone, under<br>a palm tree…","sub":"What did God tell Maryam?"},
+ "cards":[
+  {"l":[0,2],"clip":"../../episodes/05-isa/clips/n/J07.mp4","off":0,"src":"Quran, Maryam 19:22-23"},
+  {"l":[3,5],"clip":"../../episodes/05-isa/clips/n/J01.mp4","off":0,"src":"Quran, Maryam 19:24"},
+  {"l":[6,7],"clip":"../../episodes/05-isa/clips/n/J03.mp4","off":0,"src":"Quran, Maryam 19:25"},
+  {"l":[8,10],"clip":"../../episodes/05-isa/clips/n/J03.mp4","off":10,"src":"Quran, Maryam 19:26"}],
+ "end":{"emo":"🤲","big":"Do your part.<br>God does the rest.","sub":"Full story of Isa and Maryam (10 min)<br>on our channel ▶️","clip":"../../episodes/05-isa/clips/n/J16.mp4","off":5}}

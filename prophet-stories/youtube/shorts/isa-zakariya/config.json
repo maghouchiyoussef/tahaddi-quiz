@@ -1,0 +1,7 @@
+{"out":"short-isa-zakariya-en",
+ "voice":"../../episodes/05-isa/audio/part1.wav","lines":"../../episodes/05-isa/audio/lines1.json",
+ "hook":{"emo":"🤲","big":"Too old for<br>your dua?","sub":"Listen to the prayer of Zakariya"},
+ "cards":[
+  {"l":[19,21],"clip":"../../episodes/05-isa/clips/n/J04.mp4","off":0,"src":"Quran, Al Imran 3:38"},
+  {"l":[22,25],"clip":"../../episodes/05-isa/clips/n/J05.mp4","off":0,"src":"Quran, Maryam 19:7"}],
+ "end":{"emo":"✨","big":"God hears every prayer","sub":"Full story of Isa and Maryam (10 min)<br>on our channel ▶️","clip":"../../episodes/05-isa/clips/n/J14.mp4","off":0}}

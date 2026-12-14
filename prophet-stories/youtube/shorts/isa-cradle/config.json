@@ -1,0 +1,9 @@
+{"out":"short-isa-cradle-en",
+ "voice":"../../episodes/05-isa/audio/part2.wav","lines":"../../episodes/05-isa/audio/lines2.json",
+ "hook":{"emo":"👶","big":"A baby who spoke<br>from the cradle","sub":"What were his first words?"},
+ "cards":[
+  {"l":[19,21],"clip":"../../episodes/05-isa/clips/n/J09.mp4","off":0,"src":"Quran, Maryam 19:30"},
+  {"l":[22,23],"clip":"../../episodes/05-isa/clips/n/J09.mp4","off":6,"src":"Quran, Maryam 19:31"},
+  {"l":[24,25],"clip":"../../episodes/05-isa/clips/n/J05.mp4","off":0,"src":"Quran, Maryam 19:32"},
+  {"l":[26,28],"clip":"../../episodes/05-isa/clips/n/J05.mp4","off":8,"src":"Quran, Maryam 19:33"}],
+ "end":{"emo":"🤍","big":"I am the servant of God","sub":"Full story of Isa and Maryam (10 min)<br>on our channel ▶️","clip":"../../episodes/05-isa/clips/n/J01.mp4","off":10}}
