@@ -1,0 +1,406 @@
+{
+ "V0": 0.8,
+ "P2": 281.26,
+ "CUT": 236.60000000000002,
+ "POFF": [
+  0.8,
+  281.26
+ ],
+ "NPART": 2,
+ "QI": 512.7900000000001,
+ "QS": 518.26,
+ "QE": 555.76,
+ "TAIL": 556.06,
+ "T": 567.4799999999999,
+ "cards": [
+  {
+   "i": 0,
+   "clip": "K01",
+   "start": 0,
+   "end": 10.89,
+   "chapter": "",
+   "first": true
+  },
+  {
+   "i": 1,
+   "clip": "K01",
+   "off": 6,
+   "start": 10.89,
+   "end": 20.970000000000002,
+   "chapter": "",
+   "first": false
+  },
+  {
+   "i": 2,
+   "clip": "K01",
+   "off": 12,
+   "start": 20.970000000000002,
+   "end": 27.770000000000003,
+   "chapter": "",
+   "first": false
+  },
+  {
+   "i": 3,
+   "clip": "K02",
+   "start": 27.770000000000003,
+   "end": 55.53,
+   "chapter": "The star, the moon and the sun",
+   "first": true
+  },
+  {
+   "i": 4,
+   "clip": "K03",
+   "start": 55.53,
+   "end": 63.970000000000006,
+   "chapter": "The star, the moon and the sun",
+   "first": false
+  },
+  {
+   "i": 5,
+   "clip": "K04",
+   "start": 63.970000000000006,
+   "end": 80.00999999999999,
+   "chapter": "The star, the moon and the sun",
+   "first": false
+  },
+  {
+   "i": 6,
+   "clip": "K04",
+   "off": 8,
+   "start": 80.00999999999999,
+   "end": 86.49,
+   "chapter": "The star, the moon and the sun",
+   "first": false
+  },
+  {
+   "i": 7,
+   "clip": "K05",
+   "start": 86.49,
+   "end": 104.41,
+   "chapter": "Ibrahim and his father",
+   "first": true
+  },
+  {
+   "i": 8,
+   "clip": "K05",
+   "start": 104.41,
+   "end": 116.96999999999998,
+   "chapter": "Ibrahim and his father",
+   "first": false
+  },
+  {
+   "i": 9,
+   "clip": "K06",
+   "start": 116.96999999999998,
+   "end": 126.08999999999999,
+   "chapter": "The idols",
+   "first": true
+  },
+  {
+   "i": 10,
+   "clip": "K06",
+   "start": 126.08999999999999,
+   "end": 145.13,
+   "chapter": "The idols",
+   "first": false
+  },
+  {
+   "i": 11,
+   "clip": "K06",
+   "start": 145.13,
+   "end": 159.77,
+   "chapter": "The idols",
+   "first": false
+  },
+  {
+   "i": 12,
+   "clip": "K05",
+   "off": 6,
+   "start": 159.77,
+   "end": 176.17000000000002,
+   "chapter": "The idols",
+   "first": false
+  },
+  {
+   "i": 13,
+   "clip": "K01",
+   "start": 176.17000000000002,
+   "end": 185.69,
+   "chapter": "The fire",
+   "first": true
+  },
+  {
+   "i": 14,
+   "clip": "K01",
+   "start": 185.69,
+   "end": 197.13,
+   "chapter": "The fire",
+   "first": false
+  },
+  {
+   "i": 15,
+   "clip": "K01",
+   "start": 197.13,
+   "end": 206.73000000000002,
+   "chapter": "The fire",
+   "first": false
+  },
+  {
+   "i": 16,
+   "clip": "K04",
+   "start": 206.73000000000002,
+   "end": 210.41,
+   "chapter": "The fire",
+   "first": false
+  },
+  {
+   "i": 17,
+   "clip": "K04",
+   "off": 4,
+   "start": 210.41,
+   "end": 236.97,
+   "chapter": "The king who argued",
+   "first": true
+  },
+  {
+   "i": 18,
+   "clip": "K14",
+   "start": 236.97,
+   "end": 260.81000000000006,
+   "chapter": "Four birds",
+   "first": true
+  },
+  {
+   "i": 19,
+   "clip": "K14",
+   "start": 260.81000000000006,
+   "end": 273.09000000000003,
+   "chapter": "Four birds",
+   "first": false
+  },
+  {
+   "i": 20,
+   "clip": "K14",
+   "start": 273.09000000000003,
+   "end": 281.11,
+   "chapter": "Four birds",
+   "first": false
+  },
+  {
+   "i": 21,
+   "clip": "K07",
+   "start": 281.11,
+   "end": 304.55,
+   "chapter": "A valley with no water",
+   "first": true
+  },
+  {
+   "i": 22,
+   "clip": "K13",
+   "start": 304.55,
+   "end": 328.79,
+   "chapter": "A valley with no water",
+   "first": false
+  },
+  {
+   "i": 23,
+   "clip": "K09",
+   "start": 328.79,
+   "end": 349.91,
+   "chapter": "The dream",
+   "first": true
+  },
+  {
+   "i": 24,
+   "clip": "K09",
+   "start": 349.91,
+   "end": 363.91,
+   "chapter": "The dream",
+   "first": false
+  },
+  {
+   "i": 25,
+   "clip": "K09",
+   "start": 363.91,
+   "end": 380.23,
+   "chapter": "The dream",
+   "first": false
+  },
+  {
+   "i": 26,
+   "clip": "K10",
+   "start": 380.23,
+   "end": 399.75,
+   "chapter": "Building the House",
+   "first": true
+  },
+  {
+   "i": 27,
+   "clip": "K04",
+   "off": 10,
+   "start": 399.75,
+   "end": 413.43,
+   "chapter": "Building the House",
+   "first": false
+  },
+  {
+   "i": 28,
+   "clip": "K15",
+   "start": 413.43,
+   "end": 436.55,
+   "chapter": "The guests",
+   "first": true
+  },
+  {
+   "i": 29,
+   "clip": "K15",
+   "start": 436.55,
+   "end": 452.11,
+   "chapter": "The guests",
+   "first": false
+  },
+  {
+   "i": 30,
+   "clip": "K15",
+   "start": 452.11,
+   "end": 463.03,
+   "chapter": "The guests",
+   "first": false
+  },
+  {
+   "i": 31,
+   "clip": "K15",
+   "start": 463.03,
+   "end": 477.91,
+   "chapter": "The guests",
+   "first": false
+  },
+  {
+   "i": 32,
+   "clip": "K11",
+   "start": 477.91,
+   "end": 488.07000000000005,
+   "chapter": "The guests",
+   "first": false
+  },
+  {
+   "i": 33,
+   "clip": "K11",
+   "off": 6,
+   "start": 488.07000000000005,
+   "end": 512.7900000000001,
+   "chapter": "Lessons",
+   "first": true
+  }
+ ],
+ "cues": [
+  [
+   "whoosh",
+   512.7900000000001
+  ],
+  [
+   "tick",
+   519.16
+  ],
+  [
+   "tick",
+   520.16
+  ],
+  [
+   "tick",
+   521.16
+  ],
+  [
+   "tick",
+   522.16
+  ],
+  [
+   "ding",
+   522.86
+  ],
+  [
+   "tick",
+   526.66
+  ],
+  [
+   "tick",
+   527.66
+  ],
+  [
+   "tick",
+   528.66
+  ],
+  [
+   "tick",
+   529.66
+  ],
+  [
+   "ding",
+   530.36
+  ],
+  [
+   "tick",
+   534.16
+  ],
+  [
+   "tick",
+   535.16
+  ],
+  [
+   "tick",
+   536.16
+  ],
+  [
+   "tick",
+   537.16
+  ],
+  [
+   "ding",
+   537.86
+  ],
+  [
+   "tick",
+   541.66
+  ],
+  [
+   "tick",
+   542.66
+  ],
+  [
+   "tick",
+   543.66
+  ],
+  [
+   "tick",
+   544.66
+  ],
+  [
+   "ding",
+   545.36
+  ],
+  [
+   "tick",
+   549.16
+  ],
+  [
+   "tick",
+   550.16
+  ],
+  [
+   "tick",
+   551.16
+  ],
+  [
+   "tick",
+   552.16
+  ],
+  [
+   "ding",
+   552.86
+  ],
+  [
+   "win",
+   555.76
+  ]
+ ]
+}
