@@ -1,0 +1,5 @@
+Ibrahim (Abraham) episode — sources
+Quran: An-Nisa 4:125 · Al-An'am 6:76-79 · Maryam 19:42, 46-47 · Al-Anbiya 21:52-69 · Al-Baqarah 2:127, 258, 260 · Ibrahim 14:37 · As-Saffat 37:102-107 · Al-Hajj 22:27 · Hud 11:69-73
+Hadith: Sahih al-Bukhari 4563 (hasbunallah in the fire) · Sahih al-Bukhari 3364 (Hajar, Safa and Marwa, Zamzam) — owner to check numbers
+Voice: ElevenLabs flow x45u9gGppboojyOwtkbZ, voice Ashraf, approved by owner. "ya abati" in 19:42 and 37:102 replaced with assets/voice/ya-abati-ashraf.wav (owner approved).
+Clips: all reused from earlier episodes (see clip table in script-en-ar.md and each episode's sources.txt).
