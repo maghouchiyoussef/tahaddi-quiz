@@ -1,7 +1,7 @@
-# Prophet Ibrahim (Abraham) – long video, English + Arabic verses (about 11 min)
+# Prophet Ibrahim (Abraham) – long video, English + Arabic verses (about 9 min)
 
 Format (same as Musa and Isa): Arabic lines = Quran text read by the voice, then the English meaning. Lines starting with `>` are the source shown on screen (not read). Clip = background (no faces, no idols, no statues, no AI picture of the Kaaba).
-Main sources: Al-An'am (6), Maryam (19), Al-Anbiya (21), Al-Baqarah (2), Ibrahim (14), As-Saffat (37), Al-Hajj (22), An-Nisa (4).
+Main sources: Al-An'am (6), Maryam (19), Al-Anbiya (21), Al-Baqarah (2), Ibrahim (14), As-Saffat (37), Al-Hajj (22), An-Nisa (4), Hud (11).
 Hadith: Sahih al-Bukhari only. **The owner must check every hadith number on sunnah.com before the voice is made.**
 "Peace be upon him" for Ibrahim and Ismail; "peace be upon her" for Hajar is not used (she is not a prophet; we say "his wife Hajar"); ﷺ only for Prophet Muhammad.
 Words softened on purpose so the ElevenLabs filter does not block them (meaning kept): marked ⚠️.
@@ -74,6 +74,17 @@ A proud king argued with Ibrahim about God. Ibrahim said: my Lord is the One who
 "God brings the sun from the east. So you bring it from the west! And the one who disbelieved was left speechless."
 > Quran, Al-Baqarah 2:258
 
+## 5b. Four birds  (clip: K14 = Isa J11 white birds flying)
+One day, Ibrahim asked God a question, not from doubt, but from love:
+رَبِّ أَرِنِي كَيْفَ تُحْيِي الْمَوْتَىٰ قَالَ أَوَلَمْ تُؤْمِن قَالَ بَلَىٰ وَلَٰكِن لِّيَطْمَئِنَّ قَلْبِي
+"My Lord, show me how You give life to the dead. God said: do you not believe? He said: yes, but so that my heart can be at peace."
+> Quran, Al-Baqarah 2:260
+God told him to take four birds, and to put a part of them on each hill around him. Then:
+ثُمَّ ادْعُهُنَّ يَأْتِينَكَ سَعْيًا
+"Then call them. They will come to you, flying fast."
+> Quran, Al-Baqarah 2:260
+Ibrahim called, and the birds came back to life and flew to him. Even a prophet asked God to make his heart calm.
+
 ## 6. A valley with no water  (clip: K07 = Musa M07 desert, K08 = Yusuf P04 old stone well)
 Years later, God told Ibrahim to take his wife Hajar and their baby Ismail to a dry valley, where nothing grew. Ibrahim prayed:
 رَبَّنَا إِنِّي أَسْكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ عِندَ بَيْتِكَ الْمُحَرَّمِ
@@ -108,6 +119,25 @@ Then God told Ibrahim:
 "And call the people to the pilgrimage. They will come to you on foot."
 > Quran, Al-Hajj 22:27
 His call is still answered today, every single year.
+
+## 8b. The guests  (clip: K15 = Musa M09 tent in the desert)
+When Ibrahim was very old, guests came to his house. They said: peace. He said: peace. And he quickly brought them a roasted calf.
+وَلَقَدْ جَاءَتْ رُسُلُنَا إِبْرَاهِيمَ بِالْبُشْرَىٰ قَالُوا سَلَامًا قَالَ سَلَامٌ
+"Our messengers came to Ibrahim with good news. They said: peace. He said: peace."
+> Quran, Hud 11:69
+But the guests did not eat. They were angels. And they gave good news to his wife Sarah:
+فَبَشَّرْنَاهَا بِإِسْحَاقَ وَمِن وَرَاءِ إِسْحَاقَ يَعْقُوبَ
+"So We gave her good news of Ishaq, and after Ishaq, Yaqub."
+> Quran, Hud 11:71
+She was amazed. She said:
+أَأَلِدُ وَأَنَا عَجُوزٌ وَهَٰذَا بَعْلِي شَيْخًا
+"Will I have a child, when I am an old woman, and my husband is an old man?"
+> Quran, Hud 11:72
+The angels answered:
+أَتَعْجَبِينَ مِنْ أَمْرِ اللَّهِ رَحْمَتُ اللَّهِ وَبَرَكَاتُهُ عَلَيْكُمْ أَهْلَ الْبَيْتِ
+"Are you amazed at the command of God? The mercy of God and His blessings are upon you, people of this house."
+> Quran, Hud 11:73
+From Ismail came Prophet Muhammad, peace be upon him. From Ishaq came Yaqub, Yusuf, Musa and Isa, peace be upon them all.
 
 ## 9. Lessons  (clip: K11 = Isa J16 palm trees at sunset)
 Three lessons from the story of Ibrahim:
@@ -149,6 +179,8 @@ And tell us in the comments: how many did you get right?
 | K11 | palm trees at sunset | Isa J16 (have it) |
 | K12 | dry rocky valley between mountains | **new (Pixabay)** |
 | K13 | water spring coming out of rocks | **new (Pixabay)** |
+| K14 | white birds flying | Isa J11 (have it) |
+| K15 | tent in the desert | Musa M09 (have it) |
 
 ## For the owner to check before the voice
 1. Every Arabic verse against a mushaf (quran.com).
