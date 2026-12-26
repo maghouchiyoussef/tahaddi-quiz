@@ -1,0 +1,33 @@
+{
+ "T": 50.719999999999985,
+ "H": 2.5,
+ "a0": 236.22,
+ "a1": 280.14,
+ "ES": 46.719999999999985,
+ "bg": [
+  {
+   "clip": "../../episodes/06-ibrahim/clips/n/K14.mp4",
+   "off": 0,
+   "start": 0,
+   "end": 2.5
+  },
+  {
+   "clip": "../../episodes/06-ibrahim/clips/n/K14.mp4",
+   "off": 0,
+   "start": 2.5,
+   "end": 26.290000000000028
+  },
+  {
+   "clip": "../../episodes/06-ibrahim/clips/n/K14.mp4",
+   "off": 5,
+   "start": 26.290000000000028,
+   "end": 46.719999999999985
+  },
+  {
+   "clip": "../../episodes/06-ibrahim/clips/n/K02.mp4",
+   "off": 0,
+   "start": 46.719999999999985,
+   "end": 50.719999999999985
+  }
+ ]
+}

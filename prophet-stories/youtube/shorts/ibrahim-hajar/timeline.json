@@ -1,0 +1,33 @@
+{
+ "T": 54.8,
+ "H": 2.5,
+ "a0": -0.1,
+ "a1": 47.9,
+ "ES": 50.8,
+ "bg": [
+  {
+   "clip": "../../episodes/06-ibrahim/clips/n/K07.mp4",
+   "off": 0,
+   "start": 0,
+   "end": 2.5
+  },
+  {
+   "clip": "../../episodes/06-ibrahim/clips/n/K07.mp4",
+   "off": 0,
+   "start": 2.5,
+   "end": 25.890000000000004
+  },
+  {
+   "clip": "../../episodes/06-ibrahim/clips/n/K13.mp4",
+   "off": 0,
+   "start": 25.890000000000004,
+   "end": 50.8
+  },
+  {
+   "clip": "../../episodes/06-ibrahim/clips/n/K08.mp4",
+   "off": 0,
+   "start": 50.8,
+   "end": 54.8
+  }
+ ]
+}
