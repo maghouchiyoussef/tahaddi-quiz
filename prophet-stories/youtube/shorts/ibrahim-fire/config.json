@@ -1,0 +1,8 @@
+{"out":"short-ibrahim-fire-en",
+ "voice":"../../episodes/06-ibrahim/audio/part1.wav","lines":"../../episodes/06-ibrahim/audio/lines1.json",
+ "hook":{"emo":"🔥","big":"They threw him<br>into a huge fire","sub":"What did God say to the fire?"},
+ "cards":[
+  {"l":[29,31],"clip":"../../episodes/06-ibrahim/clips/n/K01.mp4","off":0,"src":"Quran, Al-Anbiya 21:68"},
+  {"l":[32,32],"clip":"../../episodes/06-ibrahim/clips/n/K01.mp4","off":4,"src":"Sahih al-Bukhari 4563"},
+  {"l":[33,36],"clip":"../../episodes/06-ibrahim/clips/n/K04.mp4","off":0,"src":"Quran, Al-Anbiya 21:69"}],
+ "end":{"emo":"🤍","big":"Allah is enough for us","sub":"Full story of Prophet Ibrahim (9 min)<br>on our channel ▶️","clip":"../../episodes/06-ibrahim/clips/n/K04.mp4","off":8}}

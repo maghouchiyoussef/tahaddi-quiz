@@ -1,0 +1,7 @@
+{"out":"short-ibrahim-heart-en",
+ "voice":"../../episodes/06-ibrahim/audio/part1.wav","lines":"../../episodes/06-ibrahim/audio/lines1.json",
+ "hook":{"emo":"🕊️","big":"Even a prophet asked<br>for a calm heart","sub":"What did Ibrahim ask God?"},
+ "cards":[
+  {"l":[40,42],"clip":"../../episodes/06-ibrahim/clips/n/K14.mp4","off":0,"src":"Quran, Al-Baqarah 2:260"},
+  {"l":[43,46],"clip":"../../episodes/06-ibrahim/clips/n/K14.mp4","off":5,"src":"Quran, Al-Baqarah 2:260"}],
+ "end":{"emo":"🤲","big":"Ask Allah for<br>a calm heart","sub":"Full story of Prophet Ibrahim (9 min)<br>on our channel ▶️","clip":"../../episodes/06-ibrahim/clips/n/K02.mp4","off":0}}

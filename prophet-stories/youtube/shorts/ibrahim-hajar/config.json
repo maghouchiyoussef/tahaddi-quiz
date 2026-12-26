@@ -1,0 +1,7 @@
+{"out":"short-ibrahim-hajar-en",
+ "voice":"../../episodes/06-ibrahim/audio/part2.wav","lines":"../../episodes/06-ibrahim/audio/lines2.json",
+ "hook":{"emo":"💧","big":"A mother, a baby,<br>and no water…","sub":"What did Hajar say?"},
+ "cards":[
+  {"l":[0,2],"clip":"../../episodes/06-ibrahim/clips/n/K07.mp4","off":0,"src":"Quran, Ibrahim 14:37"},
+  {"l":[3,4],"clip":"../../episodes/06-ibrahim/clips/n/K13.mp4","off":0,"src":"Sahih al-Bukhari 3364"}],
+ "end":{"emo":"🤍","big":"God will not<br>leave us","sub":"Full story of Prophet Ibrahim (9 min)<br>on our channel ▶️","clip":"../../episodes/06-ibrahim/clips/n/K08.mp4","off":0}}

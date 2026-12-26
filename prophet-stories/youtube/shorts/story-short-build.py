@@ -7,7 +7,7 @@ for k, s in enumerate(TL['bg']):
     n = round(s['end'] * 30) - round(s['start'] * 30)
     if n <= 0: continue
     o = f'out/bg{k}.mp4'; parts.append(o)
-    sh(f'ffmpeg -nostdin -v error -y -stream_loop -1 -ss {s.get("off") or 0} -i "{s["clip"]}" -vf "crop=608:1080,scale=1080:1920,gblur=sigma=5,fade=in:st=0:d=0.3" -frames:v {n} -an -c:v libx264 -crf 20 -preset veryfast -pix_fmt yuv420p -r 30 {o}')
+    sh(f'ffmpeg -nostdin -v error -y -stream_loop -1 -ss {s.get("off") or 0} -i "{s["clip"]}" -vf "crop=608:1080,scale=1080:1920,gblur=sigma=1.5,eq=brightness=0.03:saturation=1.15,fade=in:st=0:d=0.3" -frames:v {n} -an -c:v libx264 -crf 20 -preset veryfast -pix_fmt yuv420p -r 30 {o}')
 open('out/bg.txt', 'w').write(''.join(f"file '{os.path.basename(p)}'\n" for p in parts))
 sh('ffmpeg -nostdin -v error -y -f concat -safe 0 -i out/bg.txt -c copy out/bg.mp4')
 sh('ffmpeg -nostdin -v error -y -i out/bg.mp4 -framerate 30 -i f/%05d.png -filter_complex "[0][1]overlay=shortest=1,format=yuv420p" -c:v libx264 -crf 20 -preset veryfast -r 30 out/video.mp4')

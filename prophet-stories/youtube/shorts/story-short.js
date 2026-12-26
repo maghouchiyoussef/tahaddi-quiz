@@ -6,7 +6,7 @@ const FD = path.resolve(__dirname, '../../www/fonts') + '/';
 const f64 = p => 'data:font/' + (p.endsWith('ttf') ? 'ttf' : 'woff2') + ';base64,' + fs.readFileSync(p).toString('base64');
 const icon = 'data:image/png;base64,' + fs.readFileSync(path.resolve(__dirname, '../branding/logo-800.png')).toString('base64');
 const LN = JSON.parse(fs.readFileSync(path.resolve(DIR, CF.lines), 'utf8'));
-const H = 3.0, a0 = LN[CF.cards[0].l[0]].start - 0.1, a1 = LN[CF.cards[CF.cards.length - 1].l[1]].end + 0.3;
+const H = 2.5, a0 = LN[CF.cards[0].l[0]].start - 0.1, a1 = LN[CF.cards[CF.cards.length - 1].l[1]].end + 0.3;
 const VD = a1 - a0, ES = H + VD + 0.3, T = ES + 4.0;
 const cards = CF.cards.map((c, i) => ({ ...c, s: H + (LN[c.l[0]].start - a0) - 0.15 }));
 cards.forEach((c, i) => c.e = i + 1 < cards.length ? cards[i + 1].s : ES);
@@ -18,7 +18,10 @@ const html = `<html><head><style>
 @font-face{font-family:Q;src:url(${f64('/usr/share/fonts/opentype/fonts-hosny-amiri/AmiriQuran.ttf')})}
 html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:transparent}
 body{font-family:P,'Noto Color Emoji',sans-serif;color:#fff}
-.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,16,36,.55),rgba(6,16,36,.78) 40%,rgba(6,16,36,.85))}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,16,36,.25),rgba(6,16,36,.55) 40%,rgba(6,16,36,.7))}
+.hook .big{font-size:128px;line-height:1.08;color:#ffd54a;text-shadow:0 6px 24px #000,0 0 6px #000}
+.hook .sub{font-size:64px;text-shadow:0 4px 16px #000,0 0 4px #000}
+.hook .emo{font-size:200px}
 .brand{position:absolute;top:150px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:16px;font-size:40px;font-weight:700;color:#f6c453}
 .brand img{width:76px;height:76px;border-radius:50%}
 .sc{position:absolute;left:70px;right:70px;top:300px;bottom:360px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:30px}
@@ -33,8 +36,8 @@ body{font-family:P,'Noto Color Emoji',sans-serif;color:#fff}
 </style></head><body><div class="shade"></div><div class="brand"><img src="${icon}">Quran Tales &amp; Quiz</div><div id="v"></div></body></html>`;
 const ease = x => x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x);
 function frame(t) {
-  if (t < H) { const k = Math.min(ease(t / 0.4), 1 - ease((t - H + 0.3) / 0.3));
-    return `<div class="sc" style="opacity:${k}"><div class="emo">${CF.hook.emo}</div><div class="big">${CF.hook.big}</div><div class="sub">${CF.hook.sub}</div></div>`; }
+  if (t < H) { const k = 1 - ease((t - H + 0.3) / 0.3);
+    return `<div class="sc hook" style="opacity:${k}"><div class="emo">${CF.hook.emo}</div><div class="big">${CF.hook.big}</div><div class="sub">${CF.hook.sub}</div></div>`; }
   const c = cards.find(c => t < c.e);
   if (c) { const k = Math.min(ease((t - c.s) / 0.35), 1 - ease((t - c.e + 0.3) / 0.3)); const L = [];
     for (let i = c.l[0]; i <= c.l[1]; i++) L.push(LN[i].text);
